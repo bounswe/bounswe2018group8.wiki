@@ -1,4 +1,4 @@
-## Group Members (in alphabetical order)
+## Group Members
 * Orkan Akısü
 * Semih Arı
 * İsmail Levent Baş
