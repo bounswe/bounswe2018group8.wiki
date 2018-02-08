@@ -7,7 +7,7 @@ Date: 07 February 2018
 Time: 17:00-18:00
 
 ###  Agenda of Meeting #1
-The main goal of the first meeting is to become acquainted with other team members and determine a regular weekly meeting time. Other goals include sharing our knowledge of git to help familiarize members with the github platform, sharing github repositories that have been previously explored, distribute this weeks tasks and create "issues" in github
+The main goal of the first meeting is to become acquainted with other team members and determine a regular weekly meeting time. Other goals include sharing our knowledge of git to help familiarize members with the github platform, sharing github repositories that have been previously explored, distribute this weeks tasks and create "issues" in github.
 
 ###  Attendees
 * Orkan Akısü
