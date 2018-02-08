@@ -2,8 +2,6 @@ Welcome to bounswe2018group8 wiki!
 
 This repository is designed to be the main project environment for CmpE 352, Fundamentals of Software Engineering course at Boğaziçi University.
 
-![](https://github.com/bounswe/bounswe2018group8/blob/master/IMG_4212_Cropped.JPG?raw=true)
-
 # Boğaziçi University Software Engineering 2018 - Group 8
 ## Group Members (in alphabetical order)
 * Orkan Akısü
