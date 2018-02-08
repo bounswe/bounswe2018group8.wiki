@@ -1,0 +1,1 @@
+The meeting was arranged through Whatsapp. A Doodle poll was created in order to determine the date and time members will be available to meet. 
