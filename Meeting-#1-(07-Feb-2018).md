@@ -22,7 +22,7 @@ The main goal of the first meeting is to become acquainted with other team membe
 * Eray Sezgin
 
 ## Actions
-* The regular weekly meeting time is shifted 1 hour to 18:00-19:00 Wednesday since another course scheduled a problem session at 17:00.
+* The regular weekly meeting time is shifted 1 hour to 18:00-19:30 Wednesday since another course scheduled a problem session at 17:00.
 * We have chosen Eray Sezgin as our meeting moderator to make sure we can conduct our meetings effectively.
 * We have decided to determine the agenda of meeting #2 after our project topic is given next week. This will be done through Whatsapp.
 * Every member is responsible for studying git as a version management system. The recommendation made in lectures can be found [here.](https://www.youtube.com/watch?v=1ffBJ4sVUb4) A quick introduction to the topic can be found [here.](https://www.youtube.com/watch?v=OqmSzXDrJBk)
