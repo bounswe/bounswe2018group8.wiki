@@ -7,3 +7,11 @@ Date: 07 February 2018
 Time: 17:00-18:00
 
 ###  Attendees
+* Orkan Akısü
+* Semih Arı
+* İsmail Levent Baş
+* Abdullah Coşkun
+* Kübra Eryılmaz
+* Abdurrahim Eskin
+* Yaman Kındap
+* Eray Sezgin
