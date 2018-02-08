@@ -5,3 +5,5 @@ Location: Çatı Restaurant, New Hall, Bogazici University North Campus
 Date: 07 February 2018
 
 Time: 17:00-18:00
+
+###  Attendees
