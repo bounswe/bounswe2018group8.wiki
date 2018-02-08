@@ -22,3 +22,4 @@ Meetings will be held at 18:00-19:30 every Wednesday.
 * Piazza
 * Github
 ## Meetings
+* Meeting #1 - 07 Feb 2018, 17:00-18:00
