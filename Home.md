@@ -21,4 +21,4 @@ Meetings will be held at 18:00-19:30 every Wednesday.
 * Whatsapp Group
 * Piazza
 * Github
-
+## Meetings
