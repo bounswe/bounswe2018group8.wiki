@@ -20,3 +20,8 @@ The main goal of the first meeting is to become acquainted with other team membe
 * Abdurrahim Eskin
 * Yaman Kındap
 * Eray Sezgin
+
+## Actions
+* The regular weekly meeting time is shifted 1 hour to 18:00-19:00 Wednesday since another course scheduled a problem session at 17:00.
+* We have chosen Eray Sezgin as our meeting moderator to make sure we can conduct our meetings effectively.
+*
