@@ -6,5 +6,5 @@
 * İsmet Dağlı
 * Kübra Eryılmaz
 * Abdurrahim Eskin
-* Yaman Kındap
+* [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap)
 * Eray Sezgin (moderator)
