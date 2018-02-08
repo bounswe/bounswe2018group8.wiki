@@ -1,4 +1,4 @@
-The meeting was arranged through Whatsapp. A Doodle poll was created in order to determine the date and time members will be available to meet. The following was decided:
+The meeting was arranged through Whatsapp. A Doodle poll was created in order to determine the date and time members will be available to meet for the first time. The following was decided:
 
 Location: Çatı Restaurant, New Hall, Bogazici University North Campus
 
