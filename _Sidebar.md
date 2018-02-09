@@ -10,7 +10,7 @@
 * Eray Sezgin (moderator)
 
 ## Assignments
-* Research
+* [Research](https://github.com/bounswe/bounswe2018group8/wiki/Research)
 
 ## Meetings
 * [Meeting #1](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%231-(07-Feb-2018))
