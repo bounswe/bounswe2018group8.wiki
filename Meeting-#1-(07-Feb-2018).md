@@ -36,6 +36,7 @@ Member | Job | Deadline |
 :---: | :---: | :---: |
 Everyone | Study git | 11.02.2018 - 23:59 |
 Everyone | Document personal contributions | 11.02.2018 - 23:59 |
+Everyone | Create personal wiki page | 11.02.2018 - 23:59 |
 Everyone | Create issues and labels which seem necessary  | 11.02.2018 - 23:59 |
 Abdullah Coşkun | Bring İsmet Dağlı up to date | 11.02.2018 - 23:59 |
 Yaman Kındap | Document Meeting #1 | 11.02.2018 - 23:59 |
