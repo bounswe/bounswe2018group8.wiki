@@ -30,3 +30,12 @@ The main goal of the first meeting is to become acquainted with other team membe
 * Every member is responsible for creating a personal wiki page where we will introduce ourselves and document our personal contributions to the tasks.
 * Abdullah Coşkun will bring İsmet Dağlı up to date about the meeting and task distribution.
 * The documentation of meeting #1 will be written by Yaman Kındap. 
+
+## Tasks Table
+Member | Job | Deadline |
+:---: | :---: | :---: |
+Everyone | Study git | 11.02.2018 - 23:59 |
+Everyone | Document personal contributions | 11.02.2018 - 23:59 |
+Everyone | Create issues and labels which seem necessary  | 11.02.2018 - 23:59 |
+Abdullah Coşkun | Bring İsmet Dağlı up to date | 11.02.2018 - 23:59 |
+Yaman Kındap | Document Meeting #1 | 11.02.2018 - 23:59 |
