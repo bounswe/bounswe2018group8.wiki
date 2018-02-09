@@ -8,3 +8,6 @@
 * Abdurrahim Eskin
 * [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap)
 * Eray Sezgin (moderator)
+
+## Meetings
+* [Meeting #1](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%231-(07-Feb-2018))
