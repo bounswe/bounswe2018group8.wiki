@@ -2,7 +2,7 @@
 * Orkan Akısü
 * Semih Arı
 * [İsmail Levent Baş](https://github.com/bounswe/bounswe2018group8/wiki/İsmail-Levent-Baş)
-* Abdullah Coşkun (communicator)
+* [Abdullah Coşkun (communicator)](https://github.com/bounswe/bounswe2018group8/wiki/Abdullah-Coşkun)
 * İsmet Dağlı
 * Kübra Eryılmaz
 * Abdurrahim Eskin
