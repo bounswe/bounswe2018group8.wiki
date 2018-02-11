@@ -1,7 +1,7 @@
 ## Group Members
 * Orkan Akısü
 * Semih Arı
-* [İsmail Levent Baş] (https://github.com/bounswe/bounswe2018group8/wiki/İsmail-Levent-Baş)
+* [İsmail Levent Baş](https://github.com/bounswe/bounswe2018group8/wiki/İsmail-Levent-Baş)
 * Abdullah Coşkun (communicator)
 * İsmet Dağlı
 * Kübra Eryılmaz
