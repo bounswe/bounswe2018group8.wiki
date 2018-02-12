@@ -5,7 +5,7 @@
 * [Abdullah Coşkun (communicator)](https://github.com/bounswe/bounswe2018group8/wiki/Abdullah-Coşkun)
 * İsmet Dağlı
 * Kübra Eryılmaz
-* Abdurrahim Eskin
+* [Abdurrahim ESKİN](https://github.com/bounswe/bounswe2018group8/wiki/Abdurrahim-ESK%C4%B0N)
 * [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap)
 * Eray Sezgin (moderator)
 
