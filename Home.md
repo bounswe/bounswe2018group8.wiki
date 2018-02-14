@@ -11,7 +11,7 @@ This repository is designed to be the main project environment for CmpE 352, Fun
 * İsmet Dağlı
 * [Kübra Eryılmaz](https://github.com/bounswe/bounswe2018group8/wiki/K%C3%BCbra-Ery%C4%B1lmaz)
 * Abdurrahim Eskin
-* A.Selim Karaduman
+* [Ahmet Selim Karaduman](https://github.com/bounswe/bounswe2018group8/wiki/Selim-Karaduman)
 * [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap)
 * Eray Sezgin (moderator)
 ## Schedule
