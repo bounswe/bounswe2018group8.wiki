@@ -9,7 +9,7 @@ This repository is designed to be the main project environment for CmpE 352, Fun
 * İsmail Levent Baş
 * [Abdullah Coşkun (communicator)](https://github.com/bounswe/bounswe2018group8/wiki/Abdullah-Coşkun)
 * İsmet Dağlı
-* Kübra Eryılmaz
+* [Kübra Eryılmaz](https://github.com/bounswe/bounswe2018group8/wiki/K%C3%BCbra-Ery%C4%B1lmaz)
 * Abdurrahim Eskin
 * [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap)
 * Eray Sezgin (moderator)
