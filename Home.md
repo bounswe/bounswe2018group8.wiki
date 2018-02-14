@@ -4,7 +4,7 @@ This repository is designed to be the main project environment for CmpE 352, Fun
 
 # Boğaziçi University Software Engineering 2018 - Group 8
 ## Group Members (in alphabetical order)
-* Orkan Akısü
+* [Orkan Akısü](https://github.com/bounswe/bounswe2018group8/wiki/Orkan-Ak%C4%B1s%C3%BC)
 * Semih Arı
 * İsmail Levent Baş
 * [Abdullah Coşkun (communicator)](https://github.com/bounswe/bounswe2018group8/wiki/Abdullah-Coşkun)
