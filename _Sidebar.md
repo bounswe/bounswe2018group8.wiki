@@ -3,11 +3,12 @@
 * Semih Arı
 * [İsmail Levent Baş](https://github.com/bounswe/bounswe2018group8/wiki/İsmail-Levent-Baş)
 * [Abdullah Coşkun (communicator)](https://github.com/bounswe/bounswe2018group8/wiki/Abdullah-Coşkun)
-* İsmet Dağlı
+* [İsmet Dağlı](https://github.com/bounswe/bounswe2018group8/wiki/İsmet-Dağlı)
 * [Kübra Eryılmaz](https://github.com/bounswe/bounswe2018group8/wiki/K%C3%BCbra-Ery%C4%B1lmaz)
 * [Abdurrahim ESKİN](https://github.com/bounswe/bounswe2018group8/wiki/Abdurrahim-ESK%C4%B0N)
 * [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap)
 * Eray Sezgin (moderator)
+* [Selim Karaduman](https://github.com/bounswe/bounswe2018group8/wiki/Selim-Karaduman)
 ## Project
 * [Project Requirements](https://github.com/bounswe/bounswe2018group8/wiki/Requirements)
 ## Assignments
