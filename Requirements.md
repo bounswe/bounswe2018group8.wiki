@@ -20,9 +20,28 @@
    * **1.4** Freelancer Client Interaction
    * **1.5** Recommendation System
    * **1.6** Notification System
-
-
-
+* **2.** User Requirements
+   * **2.1** Registered User Requirements
+      * **2.1.1** Project Creation
+      * **2.1.2** Profile Creation
+      * **2.1.3** Feedback
+         * **2.1.3.1** Rating
+         * **2.1.3.2** Comment
+      * **2.1.4** Reporting
+      * **2.1.5** Searching
+      * **2.1.6** Messaging
+      * **2.1.7** Changing Mode 
+      * **2.1.8** Bidding
+      * **2.1.9** Money Transaction
+      * **2.1.10** Project Submission
+   * **2.2** Non Registered User Requirements
+      * **2.2.1** Signing Up
+      * **2.2.2** Login
+      * **2.2.3** Visibility
+   * **2.3** Admin
+      * **2.3.1** Examining Reports
+      * **2.3.2** Control Dashboard
+      * **2.3.3** Blocking
 
 
 
