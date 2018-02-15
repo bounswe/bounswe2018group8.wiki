@@ -1,5 +1,5 @@
 # ABOUT ME
-Junior student at Boğaziçi University my 6th semester.
+Junior student at Boğaziçi University.
 
 ## Contributions to Project
 
