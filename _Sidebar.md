@@ -9,7 +9,7 @@
 * [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap)
 * Eray Sezgin (moderator)
 ## Project
-*[Project Requirements](https://github.com/bounswe/bounswe2018group8/wiki/Requirements)
+* [Project Requirements](https://github.com/bounswe/bounswe2018group8/wiki/Requirements)
 ## Assignments
 * [Research](https://github.com/bounswe/bounswe2018group8/wiki/Research)
 
