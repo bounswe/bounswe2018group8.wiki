@@ -6,4 +6,4 @@ Junior student at Boğaziçi University my 6th semester.
 
 ### Contact
 * Email: ismet.dagli27@gmail.com
-* [Github](https://github.com/ismet-dagli)
+* [Github(ismet-dagli)](https://github.com/ismet-dagli)
