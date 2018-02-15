@@ -8,7 +8,8 @@
 * [Abdurrahim ESKİN](https://github.com/bounswe/bounswe2018group8/wiki/Abdurrahim-ESK%C4%B0N)
 * [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap)
 * Eray Sezgin (moderator)
-
+## Project
+*[Project Requirements](https://github.com/bounswe/bounswe2018group8/wiki/Requirements)
 ## Assignments
 * [Research](https://github.com/bounswe/bounswe2018group8/wiki/Research)
 
