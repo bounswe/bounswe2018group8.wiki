@@ -6,7 +6,7 @@ This repository is designed to be the main project environment for CmpE 352, Fun
 ## Group Members (in alphabetical order)
 * [Orkan Akısü](https://github.com/bounswe/bounswe2018group8/wiki/Orkan-Ak%C4%B1s%C3%BC)
 * Semih Arı
-* İsmail Levent Baş
+* [İsmail Levent Baş](https://github.com/bounswe/bounswe2018group8/wiki/%C4%B0smail-Levent-Ba%C5%9F)
 * [Abdullah Coşkun (communicator)](https://github.com/bounswe/bounswe2018group8/wiki/Abdullah-Coşkun)
 * [İsmet Dağlı](https://github.com/bounswe/bounswe2018group8/wiki/%C4%B0smet-Da%C4%9Fl%C4%B1)
 * [Kübra Eryılmaz](https://github.com/bounswe/bounswe2018group8/wiki/K%C3%BCbra-Ery%C4%B1lmaz)
