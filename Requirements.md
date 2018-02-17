@@ -12,6 +12,7 @@
 * **1.3.** System Properties
     + The implementation should follow the standards introduced by the World Wide Web Consortium(W3C).
 * **1.4** Response Time
+    + Every request made to the server should be responded in no more than 5 seconds.
 * **1.5** Storage Requirements
 * **1.6** Usability
 * **1.7** Process Requirements
