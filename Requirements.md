@@ -70,7 +70,10 @@
          - A non-registered user shall be able to see limited number of projects then requested to sign up.
    * **2.2.3** Admin
       * **2.2.3.1** Examining Reports
+         - An Admin shall be able to examine reports that have been send by registered users.
       * **2.2.3.2** Control Dashboard
+         - An Admin shall be able to control dashboard.
       * **2.2.3.3** Blocking
+         - An Admin shall be able to block some registered users' some or all activities or their profile who violate some certain rules.
 
 
