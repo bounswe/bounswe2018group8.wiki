@@ -10,6 +10,7 @@
 * Eray Sezgin (moderator)
 * [Selim Karaduman](https://github.com/bounswe/bounswe2018group8/wiki/Selim-Karaduman)
 ## Project
+* [Project Description](https://github.com/bounswe/bounswe2018group8/blob/master/FreelancerProjectDescription.pdf)
 * [Project Requirements](https://github.com/bounswe/bounswe2018group8/wiki/Requirements)
 ## Assignments
 * [Research](https://github.com/bounswe/bounswe2018group8/wiki/Research)
