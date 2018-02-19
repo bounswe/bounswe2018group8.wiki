@@ -14,6 +14,16 @@ Time: 16:00-17:30
 * Yaman Kındap
 * Eray Sezgin
 
+## Questions that Asked
+
+* What is the concept for projects?
+* Should the project content and description be private?
+* How we will solve problems that between clients and customers?
+* How the money exchange will be?
+*  What is the limits for non-registered users?
+* What is the feedback mechanism?
+* How sould be the recomendation mechanism?
+
 ## Summary of Meeting
 
 * Requirements will be updated through out the project.
