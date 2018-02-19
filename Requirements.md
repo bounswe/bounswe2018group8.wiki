@@ -1,3 +1,7 @@
+## Glossary
+*
+*
+
 ##  1.Non-Functional Requirements
 * **1.1** Privacy
    * **1.1.1** Anonymity
