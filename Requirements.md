@@ -26,7 +26,7 @@
          - Semantic tagging shall be used for description of posts. Wikidata API may be utilized.
       * **2.1.1.2**  Filtered Search
          - The search engine shall support filtering by category and price.
-   * **2.1.2** Project Creation
+   * **2.1.2** Project Creation Mechanism
    * **2.1.3** Bidding Mechanism
       - There shall be a bidding mechanism such that the biddings of the freelancer shall only be seen by the corresponding client.
    * **2.1.4** Freelancer Client Interaction
