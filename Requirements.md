@@ -108,8 +108,7 @@
     - Every user shall be able to store at least reasonable(to be decided later) amount of data.
 * **2.6** Usability
     - The platform shall be easy to use and easily learnable.
-* **2.7** Process Requirements
-    
+
 
 ***
 
