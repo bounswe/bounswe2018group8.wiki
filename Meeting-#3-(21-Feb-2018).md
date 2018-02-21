@@ -31,5 +31,7 @@ Member | Job | Deadline |
 :---: | :---: | :---: |
 Everyone | Attend additional meeting | 22.2.2018 17.00 |
 Semih Arı | Update Readme part | 25.2.2018 23.59 |
-[INPUT] | [INPUT] | [INPUT] |
-[INPUT] | [INPUT] | [INPUT] |
+Orkan Akısü | Update home page | 25.2.2018 23.59 |
+Selim Karaduman | revise requirements | 25.2.2018 23.59 |
+Abdullah Coşkun and Kübra Eryılmaz | Create project planning according to decisions in additonal meeting | 25.2.2018 23.59 |
+Abdullah Coşkun | Document meeting notes over Yaman's template | 21.2.2018 23.59 |
