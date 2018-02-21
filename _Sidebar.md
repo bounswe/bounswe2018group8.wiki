@@ -24,5 +24,5 @@
 ## Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2018group8/wiki/Communication-Plan)
 
-## Templates
+## Templates
 * [Meeting Template](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-Template)
