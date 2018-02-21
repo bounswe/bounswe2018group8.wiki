@@ -1,6 +1,32 @@
 ## Glossary
-*
-*
+* **System** : The entire application with every feature for both web and Android.
+
+* **Guest** : A person who is not signed in or signed up yet.
+
+* **User** : A person who is registered to the system.
+
+* **Username** : A unique string that identifies a user.
+
+* **Password** : A secret string that is used to users' right to enter the system.
+
+* **Profile page** : A page that contains information about the corresponding user.
+
+* **Project** : An assignment that is created by a user on the system.
+
+* **Tag** : A distinctive string that describes a feature about projects.
+
+* **Admin** : A person who is able to control the system.
+
+* **Client** : A user who creates new projects on the system.
+
+* **Freelancer** : A user who develops the projects given by the client.
+ 
+* **Bidding** : A mechanism with which freelancer states his desired salary r a project.
+
+* **Rating** : A mechanism which helps users to evaluatenother user.
+
+* **Messaging** : A mechanism with which freelancer and client can communicate privately.
+
 
 ##  1.Non-Functional Requirements
 * **1.1** Privacy
