@@ -18,5 +18,5 @@ Kübra Eryılmaz
 Ahmet Selim Karaduman 
 
 Abdullah Coşkun
-### Conclusion
+### Summary of Meeting
 The draft of project requirements is settled , will be documented by Abdullah Coşkun and will be developed by attendees of this meeting.
