@@ -47,7 +47,7 @@
       - The clients shall be recommended freelancers based on shared project participation, project content and specifications.
    * **1.1.6** Notification System
       - Any change in the project description shall be notified to freelancers who made a bid on the project.
-   * **1.1.7* Browsing
+   * **1.1.7** Browsing
       - A user shall be able to view the public projects on the home page.
       - A client shall be able to view the recommended freelancers.
       - A freelancer shall be able to view the recommended projects.
