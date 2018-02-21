@@ -23,3 +23,7 @@ Abdullah Coşkun
 * Project requirements will be documented by Abdullah Coşkun.
 * Requirements part will be developed by attendees of this meeting.
 ## Task Table
+Member | Job | Deadline |
+:---: | :---: | :---: |
+Abdullah Coşkun | Document the project requirements | 15.02.2018 - 23:59 |
+Everyone | Develop the project requirements | 18.02.2018 - 23.59 |
