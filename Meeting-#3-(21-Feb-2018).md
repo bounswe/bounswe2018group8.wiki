@@ -7,7 +7,7 @@ Date: 21 February 2018
 Time: 18:00-19:00
 
 ###  Agenda of Meeting #3
- The Main goal of this meeting is to distribute the task of revision of project requirements and creating a project plan.
+ The main goal of this meeting is to distribute the task of revision of project requirements and creating a project plan.
 
 ###  Attendees
 * Abdullah Coşkun
