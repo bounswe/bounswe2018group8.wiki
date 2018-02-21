@@ -75,6 +75,7 @@
       * **1.2.2.1** Signing Up
          - A non-registered user shall be able to sign up to the service.
       * **1.2.2.2** Login
+         - A guest user shall be able to enter the system with his/her username and password.
       * **1.2.2.3** Visibility
          - A non-registered user shall be able to see limited number of projects then requested to sign up.
    * **1.2.3** Admin
@@ -99,12 +100,15 @@
    * **2.2.2** Password Requirements
       - To be able to sign up users shall be required to have a secure password.
 * **2.3.** System Properties
-    + The implementation should follow the standards introduced by the World Wide Web Consortium(W3C).
+    - The implementation should follow the standards introduced by the World Wide Web Consortium(W3C).
 * **2.4** Response Time
-    + Every request made to the server should be responded in no more than 5 seconds.
+    - Every request made to the server should be responded in no more than 5 seconds.
 * **2.5** Storage Requirements
+    - Every user shall be able to store at least reasonable(to be decided later) amount of data.
 * **2.6** Usability
+    - The platform shall be easy to use and easily learnable.
 * **2.7** Process Requirements
+    - 
 
 ***
 
