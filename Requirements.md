@@ -50,26 +50,27 @@
 * **1.2** User Requirements
    * **1.2.1** Registered User Requirements
       * **1.2.1.1** Project Creation
-         - Every user shall be able to create a project.
+         - A user shall be able to create a project.
       * **1.2.1.2** Profile Creation
          - A user shall have a profile page and he/she shall be able to enter his details, experiences and so on to his/her profile.
       * **1.2.1.3** Feedback
          * **1.2.1.3.1** Rating
-            - A user shall be able to rate his/her freelancer/client, but only if the project has been finished.
+            - A client can rate the freelancer that works on the project after the client approves the project is ended
          * **1.2.1.3.2** Comment
-            - A user shall be able to leave a comment about his/her freelancer/client, but only if the project has been finished.
+            - A user shall be able to leave a comment about his/her freelancer/client, after the project has been completed.
       * **1.2.1.4** Reporting
-         - A user shall be able to report the other if he/she encounters an inconvenience.
+         - A user shall be able to report the other after he/she encounters an inconvenience.
       * **1.2.1.5** Searching
-         - Every user shall be able to make searches (preferably semantic-tag search or filtered search).
+         - The user shall be able to search a project with a given set of keywords
+         - The system shall be able to provide a search mechanism that sorts the results according to the similarities with the provided search keywords
       * **1.2.1.6** Messaging
          - Freelancer and Client shall be able to communicate privately after agreeing on the job.
       * **1.2.1.7** Changing Mode 
          - A user shall be to switch modes between Client Mode and Freelancer Mode.
       * **1.2.1.8** Bidding
-         - Every freelancer shall be able to bid on an open project.
+         - A freelancer shall be able to bid on an open project.
       * **1.2.1.9** Financial Transaction
-         - Every user shall be able to load money to his/her account.
+         - A user shall be able to load money to his/her account.
       * **1.2.1.10** Project Submission
          - A freelancer shall be able to submit his/her project
    * **1.2.2** Non Registered User Requirements
@@ -92,7 +93,7 @@
 ##  2.Non-Functional Requirements
 * **2.1** Privacy
    * **2.1.1** Anonymity
-      - Every user shall be able to protect his/her anonymity by not sharing his/her real identity.
+      - A user shall be able to protect his/her anonymity by not sharing his/her real identity.
    * **2.1.2** Project Privacy
       - A client shall be able to choose whether he/she wants his/her project to be public or private.
 * **2.2** Security
@@ -103,9 +104,9 @@
 * **2.3.** System Properties
     - The implementation should follow the standards introduced by the World Wide Web Consortium(W3C).
 * **2.4** Response Time
-    - Every request made to the server should be responded in no more than 5 seconds.
+    - A request made to the server should be responded in no more than 5 seconds.
 * **2.5** Storage Requirements
-    - Every user shall be able to store at least reasonable(to be decided later) amount of data.
+    - A user shall be able to store at least reasonable(to be decided later) amount of data.
 * **2.6** Usability
     - The platform shall be easy to use and easily learnable.
 
