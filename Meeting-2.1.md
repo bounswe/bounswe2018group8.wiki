@@ -19,4 +19,7 @@ Ahmet Selim Karaduman
 
 Abdullah Coşkun
 ### Summary of Meeting
-The draft of project requirements is settled , will be documented by Abdullah Coşkun and will be developed by attendees of this meeting.
+* The draft of project requirements is settled.
+* Project requirements will be documented by Abdullah Coşkun.
+* Requirements part will be developed by attendees of this meeting.
+## Task Table
