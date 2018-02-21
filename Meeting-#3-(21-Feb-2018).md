@@ -17,12 +17,19 @@ Time: 18:00-19:00
 * Semih Arı
 
 ## Summary of Meeting
-*
-*
+* We went over feedback about our project requirements part which was given by instructors on Monday.
+* We decided Selim Karaduman improve requirements according to feedback.
+* We decided to update both readme and home page.
+* ReadMe will be updated by Semih Arı and home page will be updated by Orkan Akısü.
+* We talked about project plan we couldn't arrange a final plan.
+* We decided to make an additional meeting on Thursday at 17.00.
+* The plan will be create by Kübra Eryılmaz and Abdullah Coşkun.
+* The meeting notes will be documented by Abdullah Coşkun over template which was created by Yaman Kındap. 
 
 ## Tasks Table
 Member | Job | Deadline |
 :---: | :---: | :---: |
-[INPUT] | [INPUT] | [INPUT] |
+Everyone | Attend additional meeting | 22.2.2018 17.00 |
+Semih Arı | Update Readme part | 25.2.2018 23.59 |
 [INPUT] | [INPUT] | [INPUT] |
 [INPUT] | [INPUT] | [INPUT] |
