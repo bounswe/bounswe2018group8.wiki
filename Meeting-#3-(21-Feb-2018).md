@@ -1,4 +1,4 @@
-The meeting will took place at its regular time.
+The meeting took place at its regular time.
 
 Location: **[INPUT CLASSROOM]** ,Computer Engineering Building(BM), Bogazici University North Campus
 
