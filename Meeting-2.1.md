@@ -26,4 +26,4 @@ Abdullah Coşkun
 Member | Job | Deadline |
 :---: | :---: | :---: |
 Abdullah Coşkun | Document the project requirements | 15.02.2018 - 23:59 |
-Everyone | Develop the project requirements | 18.02.2018 - 23.59 |
+Attendees of Meeting 2.1 | Develop the project requirements | 18.02.2018 - 23.59 |
