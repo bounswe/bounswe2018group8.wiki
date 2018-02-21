@@ -25,3 +25,4 @@ Meetings will be held at 18:00-19:30 every Wednesday.
 * [Meeting #2](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%232-(14-Feb-2018)) - 14 Feb 2018, 18:00-19:00
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group8/wiki/Customer-Meeting-%231) - 15 Feb 2018, 16:00-17:30
 * [Meeting #2.1](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-2.1) - 15 Feb 2018, 17:30-19:00
+* [Meeting #3](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%233-(21-Feb-2018)) - 21 Feb 2018
