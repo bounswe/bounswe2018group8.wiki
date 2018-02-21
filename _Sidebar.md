@@ -23,3 +23,6 @@
 * [Meeting #3](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%233-(21-Feb-2018))
 ## Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2018group8/wiki/Communication-Plan)
+
+## Templates
+* [Meeting Template](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-Template)
