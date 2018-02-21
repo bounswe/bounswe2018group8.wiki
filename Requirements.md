@@ -73,6 +73,8 @@
          - A user shall be able to load money to his/her account.
       * **1.2.1.10** Project Submission
          - A freelancer shall be able to submit his/her project
+      * **1.2.1.11** Freelancer Selection
+         - A client shall be able to select the freelancer who has made a bid to his/her project.
    * **1.2.2** Non Registered User Requirements
       * **1.2.2.1** Signing Up
          - A non-registered user shall be able to sign up to the service.
