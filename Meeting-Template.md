@@ -10,6 +10,8 @@ Time: 18:00-19:00
 *
 *
 
+**[INPUT PICTURE]**
+
 ###  Attendees
 *
 *
