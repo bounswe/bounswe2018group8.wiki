@@ -23,9 +23,9 @@ Attendees
 
 Summary of Meeting
 
-Tasks Table
-
-Member	Job	Deadline
-[INPUT]	[INPUT]	[INPUT]
-[INPUT]	[INPUT]	[INPUT]
-[INPUT]	[INPUT]	[INPUT]
+## Tasks Table
+Member | Job | Deadline |
+:---: | :---: | :---: |
+[INPUT] | [INPUT] | [INPUT] |
+[INPUT] | [INPUT] | [INPUT] |
+[INPUT] | [INPUT] | [INPUT] |
