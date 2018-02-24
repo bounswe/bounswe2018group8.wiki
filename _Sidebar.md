@@ -21,6 +21,7 @@
    * [Meeting 2.1](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-2.1)
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group8/wiki/Customer-Meeting-%231)
 * [Meeting #3](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%233-(21-Feb-2018))
+   * [Meeting 3.1](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%233.1)
 ## Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2018group8/wiki/Communication-Plan)
 
