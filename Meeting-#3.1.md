@@ -23,7 +23,7 @@ Time: 17:00-18:00
 
 ### Summary of Meeting
 * Meeting time was discussed and a survey will be made.
-* We arrange a basic project plan after we discuss about it.
+* We arranged a basic project plan after we discuss about it.
 * Updating of ReadMe and Home page tasks remains previous owners.
 * After Selim revise requirements part İsmet Dağlı and Abdullah Coşkun will examine this part and if necessary revise it again.
 * Selim Karaduman and Kübra Eryılmaz will create project plan according to decisions in this meeting.
