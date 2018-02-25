@@ -56,7 +56,7 @@
 * **1.2** User Requirements
    * **1.2.1** Registered User Requirements
       * **1.2.1.1** Project Creation
-         - A user shall be able to create a project.
+         - A user shall be able to create a project with providing the necessary information at least description, heading and attachments.
       * **1.2.1.2** Profile Creation
          - A user shall have a profile page and he/she shall be able to enter his details, experiences and so on to his/her profile.
       * **1.2.1.3** Feedback
