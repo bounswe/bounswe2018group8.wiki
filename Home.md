@@ -4,8 +4,7 @@
 ![](https://i.imgur.com/layMbnv.jpg)
 
 
-We are **The Grateful Eight**, Group 8 of Boğaziçi University SWE 2018 and we are making a year long project for [CmpE 352](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) and its follow-up [CmpE 451](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451) courses.
-
+_We are **The Grateful Eight**, Group 8 of Boğaziçi University SWE 2018 and we are making a year long project for [CmpE 352](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) and its follow-up [CmpE 451](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451) courses._
 ***
 ## Project Description
 The main objective of the project is providing an environment for clients and freelancers to collaborate in a single platform. The clients may create their projects and jobs about programming, writing, design, development etc. and post the details on this platform to find an expert on such topics. The freelancers are free to bid on these projects until a certain deadline that is specifically determined by the client. After collecting these bids, the client may agree with one of these freelancers. The agreement includes details such as job completion deadline, total fee to be paid, payment options and so on.
