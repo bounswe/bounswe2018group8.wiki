@@ -6,12 +6,12 @@ Date: 22.02.2018
 
 Time: 17:00-18:00
 
-Agenda of Meeting #3.1
+## Agenda of Meeting #3.1
 
 * Discuss a solution to the low attendance of Meeting #3 and a new date for regular meetings.
 * 
 
-Attendees
+## Attendees
 
 * Yaman Kındap
 * Abdullah Coşkun
@@ -21,7 +21,7 @@ Attendees
 * Selim Karaduman
 * Orkan Akısü
 
-Summary of Meeting
+### Summary of Meeting
 
 ## Tasks Table
 Member | Job | Deadline |
