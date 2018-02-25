@@ -20,16 +20,5 @@ The main objective of the project is providing an environment for clients and fr
 * [Ahmet Selim Karaduman](https://github.com/bounswe/bounswe2018group8/wiki/Selim-Karaduman)
 * [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap)
 * [Eray Sezgin](https://github.com/bounswe/bounswe2018group8/wiki/Eray-Sezgin) (moderator)
-## Schedule
-Meetings will be held at 18:00-19:30 every Wednesday.
-## Means of Communication
-* GitHub
-* Piazza
-* WhatsApp group chat
 ## Meetings
-* [Meeting #1](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%231-(07-Feb-2018)) - 07 Feb 2018, 17:00-18:00
-* [Meeting #2](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%232-(14-Feb-2018)) - 14 Feb 2018, 18:00-19:00
-* [Customer Meeting #1](https://github.com/bounswe/bounswe2018group8/wiki/Customer-Meeting-%231) - 15 Feb 2018, 16:00-17:30
-* [Meeting #2.1](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-2.1) - 15 Feb 2018, 17:30-19:00
-* [Meeting #3](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%233-(21-Feb-2018)) - 21 Feb 2018
-* [Meeting #3.1](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%233.1) - 22 Feb 2018
+Weekly meetings are held at 18:00 every Wednesday. Team members communicate through GitHub, Piazza and WhatsApp group chat. Meeting notes can be accessed [here](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-Notes).
