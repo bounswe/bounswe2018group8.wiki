@@ -18,7 +18,7 @@ We are **The Grateful Eight**, Group 8 of Boğaziçi University SWE 2018 and we 
 * [Abdurrahim Eskin](https://github.com/bounswe/bounswe2018group8/wiki/Abdurrahim-ESK%C4%B0N)
 * [Ahmet Selim Karaduman](https://github.com/bounswe/bounswe2018group8/wiki/Selim-Karaduman)
 * [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap)
-* Eray Sezgin (moderator)
+* [Eray Sezgin](https://github.com/bounswe/bounswe2018group8/wiki/Eray-Sezgin) (moderator)
 ## Schedule
 Meetings will be held at 18:00-19:30 every Wednesday.
 ## Means of Communication
