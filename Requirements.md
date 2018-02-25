@@ -27,6 +27,8 @@
 
 * **Messaging** : A mechanism with which freelancer and client can communicate privately.
 
+* **Dashboard** : A collection of data displayed in a graphical layout.
+
 
 ##  1. Functional Requirements
 * **1.1** System Requirements
