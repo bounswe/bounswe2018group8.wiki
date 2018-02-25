@@ -12,7 +12,7 @@ We are **The Grateful Eight**, Group 8 of Boğaziçi University SWE 2018 and we 
 * [Orkan Akısü](https://github.com/bounswe/bounswe2018group8/wiki/Orkan-Ak%C4%B1s%C3%BC)
 * [Semih Arı](https://github.com/bounswe/bounswe2018group8/wiki/Semih-Ar%C4%B1)
 * [İsmail Levent Baş](https://github.com/bounswe/bounswe2018group8/wiki/%C4%B0smail-Levent-Ba%C5%9F)
-* [Abdullah Coşkun (communicator)](https://github.com/bounswe/bounswe2018group8/wiki/Abdullah-Coşkun)
+* [Abdullah Coşkun ](https://github.com/bounswe/bounswe2018group8/wiki/Abdullah-Coşkun)(communicator)
 * [İsmet Dağlı](https://github.com/bounswe/bounswe2018group8/wiki/%C4%B0smet-Da%C4%9Fl%C4%B1)
 * [Kübra Eryılmaz](https://github.com/bounswe/bounswe2018group8/wiki/K%C3%BCbra-Ery%C4%B1lmaz)
 * [Abdurrahim Eskin](https://github.com/bounswe/bounswe2018group8/wiki/Abdurrahim-ESK%C4%B0N)
