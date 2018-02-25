@@ -1,4 +1,4 @@
-Welcome to bounswe2018group8 wiki!
+![](https://i.imgur.com/layMbnv.jpg)Welcome to bounswe2018group8 wiki!
 
 This repository is designed to be the main project environment for CmpE 352, Fundamentals of Software Engineering course at Boğaziçi University.
 
