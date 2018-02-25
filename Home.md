@@ -22,9 +22,9 @@ We are **The Grateful Eight**, Group 8 of Boğaziçi University SWE 2018 and we 
 ## Schedule
 Meetings will be held at 18:00-19:30 every Wednesday.
 ## Means of Communication
-* Whatsapp Group
+* GitHub
 * Piazza
-* Github
+* WhatsApp group chat
 ## Meetings
 * [Meeting #1](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%231-(07-Feb-2018)) - 07 Feb 2018, 17:00-18:00
 * [Meeting #2](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%232-(14-Feb-2018)) - 14 Feb 2018, 18:00-19:00
