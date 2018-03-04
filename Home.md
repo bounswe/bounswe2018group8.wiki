@@ -21,4 +21,5 @@ The main objective of the project is providing an environment for clients and fr
 * [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap)
 * [Eray Sezgin](https://github.com/bounswe/bounswe2018group8/wiki/Eray-Sezgin) (moderator)
 ## Meetings
-Weekly meetings are held at 17:00 every Thursday. Team members communicate through GitHub, Piazza and WhatsApp group chat. Meeting notes can be accessed [here](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-Notes).
+Weekly meetings are held at 17:00 every Thursday. Meeting notes can be accessed [here](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-Notes).  
+Team members communicate through GitHub, Piazza and WhatsApp group chat.
