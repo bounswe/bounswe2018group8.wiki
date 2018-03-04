@@ -25,6 +25,9 @@ Time: 17:00-18:00
 * The user scenarios we created during the class period were written again for consistency. 
 * Last weeks feedback was discussed.
 
+
+![](bounswe2018group8/Auxiliary/IMG_9104.JPG)
+
 ## Tasks Table
 Member | Job | Deadline |
 :---: | :---: | :---: |
