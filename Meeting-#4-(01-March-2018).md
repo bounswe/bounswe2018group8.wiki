@@ -26,7 +26,7 @@ Time: 17:00-18:00
 * Last weeks feedback was discussed.
 
 
-![](bounswe2018group8/Auxiliary/IMG_9104.JPG)
+![](https://github.com/bounswe/bounswe2018group8/blob/master/Auxiliary/IMG_9104.JPG?raw=true)
 
 ## Tasks Table
 Member | Job | Deadline |
