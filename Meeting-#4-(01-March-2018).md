@@ -21,12 +21,18 @@ Time: 17:00-18:00
 * Eray Sezgin
 
 ## Summary of Meeting
-* 
-*
+* The mock-up design is discussed in depth and a picture of the first template is provided below.
+* The user scenarios we created during the class period were written again for consistency. 
+* Last weeks feedback was discussed.
 
 ## Tasks Table
 Member | Job | Deadline |
 :---: | :---: | :---: |
-[INPUT] | [INPUT] | [INPUT] |
-[INPUT] | [INPUT] | [INPUT] |
-[INPUT] | [INPUT] | [INPUT] |
+Yaman Kındap | Documentation of Meeting #4 | 04.03.2018 - 23:59  |
+Abdurrahim Eskin | Mock-ups Design and Implementation | 04.03.2018 - 23:59 |
+Semih Arı | Mock-ups Design and Implementation | 04.03.2018 - 23:59 |
+Kübra Eryılmaz | Mock-ups Design and Implementation | 04.03.2018 - 23:59 |
+Selim Karaduman | Mock-ups Design and Implementation | 04.03.2018 - 23:59 |
+Abdullah Coşkun | Documentation of User Scenarios | 04.03.2018 - 23:59 |
+Orkan Akısü | Documentation of User Scenarios | 04.03.2018 - 23:59 |
+İsmet Dağlı | Revision of Project Plan | 04.03.2018 - 23:59 |
