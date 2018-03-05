@@ -1,8 +1,24 @@
 ##  Melisa Erdem
-Melisa was born in Bursa she graduated from an high school in İstanbul. Currently she is an undergraduate Management student. She made jewelry as an hoby but after her friends really liked them she decided to make some money from it. At first she tried to sell over Instagram but she could not create a loyal customer base. Then she wanted to own a website for selling it but she has no qualification about web designing. After that a friend of her recommended to hire a free lancer and this brings her this website.
-Acceptance Criteria
-*a
+Melisa was born in Bursa she graduated from an high school in İstanbul. Currently she is an undergraduate Management student. She made jewelry as an hoby but after her friends really liked them she decided to make some money from it. At first she tried to sell over Instagram but she could not create a loyal customer base. Then she wanted to own a website for selling it but she has no qualification about web designing. After that a friend of her recommended to hire a free lancer and this brings her this website. She is using mobile application to hire a free lancer.
+## User Scenario
+* First she has to sign up then she have to login.
+* Second she has to create project.
+* Third she should see free lancers who are bidding for her project and their qualifications then she choose one of the free lancer and give the project for her.
+* Then she has to take the project and pay to the website.
+* At last she should be able to rate and comment about free lancer.
 ## Mehmet Yiğit
-Mehmet was born in Mersin and he spent her life in Mersin till he get into Computer Engineering in Boğaziçi University. He was very interested in programming since high school but but he is not very interested in lectures so it is his sixth year in computer engineering. Another things he is interested in are his games. He spent almost exclusively his money for them. However it became an issue so he wanted to solve it, he is very good at a lot of programming language like C++ Phyton java etc. He made many web and mobile application but never turned this into money. Then he decided to became a free lancer but he wants a platform that provide him customers who is aware of value of his knowledge and also projects in his area.
+Mehmet was born in Mersin and he spent her life in Mersin till he get into Computer Engineering in Boğaziçi University. He was very interested in programming since high school but but he is not very interested in lectures so it is his sixth year in computer engineering. Another things he is interested in are his games. He spent almost exclusively his money for them. However it became an issue so he wanted to solve it, he is very good at a lot of programming language like C++ Phyton java etc. He made many web and mobile application but never turned this into money. Then he decided to became a free lancer but he wants a platform that provide him customers who is aware of value of his knowledge and also projects in his area. He is using freelancer system over his computer.
+## User Scenario
+* First he has to sign up then she have to login.
+* Second he has to create a profile.
+* Third she should see projects which is related to his qualification which is given in his profile.
+* Then when he is interested in some projects he has to bid for them. 
+* Then when client accept his bid, he should be transferred a page where he can upload the project.
+* At last after he delivered project he get paid and he should be able to comment and rate.
 ### Sami Şükrü Sayın
-Sami Şükrü Sayın was born in Ankara, 1964. He is a retired colonel and he wanted to open a restaurant which especially specialized at meatballs. He planned with his friends at army everything and they opened it in Sultanahmet. They became quite popular in area but still other than the people of the region nobody haven't heard them. A friend of Sami advised him to be a part of yemeksepeti but Sami is so stingy to give them commission and he is a bit paranoiac he don't trust them either.Then his friend advised him to hire a free lancer to make his own website he did not trust that too. However after he learnt about recommendation system and reliability of free lancer website he decided to give it a shot.
+Sami Şükrü Sayın was born in Ankara, 1964. He is a retired colonel and he wanted to open a restaurant which especially specialized at meatballs. He planned with his friends at army everything and they opened it in Sultanahmet. They became quite popular in area but still other than the people of the region nobody haven't heard them. A friend of Sami advised him to be a part of yemeksepeti but Sami is so stingy to give them commission and he is a bit paranoiac he doesn't trust them either.Then his friend advised him to hire a free lancer to make his own website he did not trust that too. However after he learnt about recommendation system and reliability of free lancer website he decided to give it a shot. He is using freelancer system over his computer.
+* First he has to sign up then she have to login.
+* Second he has to create project.
+* Third he should see free lancers who are bidding for his project and their qualifications and comments about them (it is the most essential area for him) then he choose one of the free lancer and give the project for him.
+* Then he has to take the project and pay to the website.
+* At last he should be able to rate and comment about free lancer.
