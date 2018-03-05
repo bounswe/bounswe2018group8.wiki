@@ -17,6 +17,7 @@ Mehmet was born in Mersin and he spent her life in Mersin till he get into Compu
 * At last after he delivered project he get paid and he should be able to comment and rate.
 ### Sami Şükrü Sayın
 Sami Şükrü Sayın was born in Ankara, 1964. He is a retired colonel and he wanted to open a restaurant which especially specialized at meatballs. He planned with his friends at army everything and they opened it in Sultanahmet. They became quite popular in area but still other than the people of the region nobody haven't heard them. A friend of Sami advised him to be a part of yemeksepeti but Sami is so stingy to give them commission and he is a bit paranoiac he doesn't trust them either.Then his friend advised him to hire a free lancer to make his own website he did not trust that too. However after he learnt about recommendation system and reliability of free lancer website he decided to give it a shot. He is using freelancer system over his computer.
+## User Scenario
 * First he has to sign up then she have to login.
 * Second he has to create project.
 * Third he should see free lancers who are bidding for his project and their qualifications and comments about them (it is the most essential area for him) then he choose one of the free lancer and give the project for him.
