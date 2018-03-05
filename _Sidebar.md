@@ -18,6 +18,9 @@
 
 ## Planning
 * [User Personas and Scenarios](https://github.com/bounswe/bounswe2018group8/wiki/User-Personas-and-Scenarios)
+* [Web Mockups](https://github.com/bounswe/bounswe2018group8/wiki/Browser-Mockup)
+* [Mobile Mockups](https://github.com/bounswe/bounswe2018group8/wiki/Mobile-Mockups)
+
 ## [Meetings](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-Notes)
 * [Meeting #1](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%231-(07-Feb-2018))
 * [Meeting #2](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%232-(14-Feb-2018))
