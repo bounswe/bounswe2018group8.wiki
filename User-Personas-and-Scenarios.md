@@ -3,9 +3,9 @@ Melisa was born in Bursa she graduated from an high school in İstanbul. Current
 ## User Scenario
 * First she has to sign up then she have to login.
 * Second she has to create project.
-* Third she should see free lancers who are bidding for her project and their qualifications then she choose one of the free lancer and give the project for her.
-* Then she has to take the project and pay to the website.
-* At last she should be able to rate and comment about free lancer.
+* Third she should see free lancers who are bidding for her project and their qualifications.
+* Then she should be able to visit profile of free lancers who bid her project give the project for  him/her.
+* At last she has to take the project and pay to the website and she should be able to rate and comment about free lancer.
 ## Mehmet Yiğit
 Mehmet was born in Mersin and he spent her life in Mersin till he get into Computer Engineering in Boğaziçi University. He was very interested in programming since high school but but he is not very interested in lectures so it is his sixth year in computer engineering. Another things he is interested in are his games. He spent almost exclusively his money for them. However it became an issue so he wanted to solve it, he is very good at a lot of programming language like C++ Phyton java etc. He made many web and mobile application but never turned this into money. Then he decided to became a free lancer but he wants a platform that provide him customers who is aware of value of his knowledge and also projects in his area. He is using freelancer system over his computer.
 ## User Scenario
@@ -20,6 +20,6 @@ Sami Şükrü Sayın was born in Ankara, 1964. He is a retired colonel and he wa
 ## User Scenario
 * First he has to sign up then she have to login.
 * Second he has to create project.
-* Third he should see free lancers who are bidding for his project and their qualifications and comments about them (it is the most essential area for him) then he choose one of the free lancer and give the project for him.
-* Then he has to take the project and pay to the website.
-* At last he should be able to rate and comment about free lancer.
+* Third he should see free lancers who are bidding for his project and their qualifications.
+* Then he should be able to visit profile of free lancers who bid his project give the project for  him/her.
+* At last he has to take the project and pay to the website and he should be able to rate and comment about free lancer.
