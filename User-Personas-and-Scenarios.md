@@ -11,7 +11,7 @@ Mehmet was born in Mersin and he spent her life in Mersin till he get into Compu
 ## User Scenario
 * First he has to sign up then he have to login.
 * Second he has to create a profile.
-* Third she should see projects which is related to his qualification which is given in his profile.
+* Third he should see projects which is related to his qualification which is given in his profile.
 * Then when he is interested in some projects he has to bid for them. 
 * Then when client accept his bid, he should be transferred a page where he can upload the project.
 * At last after he delivered project he get paid and he should be able to comment and rate.
