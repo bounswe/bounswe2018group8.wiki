@@ -23,3 +23,4 @@ Orkan Akısü | Mock-ups Design and Implementation | 09.03.2018 - 17.00 |
 Semih Arı | Mock-ups Design and Implementation | 09.03.2018 - 17.00 |
 Abdullah Coşkun| Mock-ups Design and Implementation | 09.03.2018 - 17.00 |
 Selim Karaduman | Mock-ups Design and Implementation | 09.03.2018 - 17.00 |
+Abdullah Coşkun|  Documentation of Meeting | 09.03.2018 - 17.00 |
