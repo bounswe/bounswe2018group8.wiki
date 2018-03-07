@@ -9,7 +9,7 @@ Melisa was born in Bursa she graduated from an high school in İstanbul. Current
 ## Mehmet Yiğit
 Mehmet was born in Mersin and he spent her life in Mersin till he get into Computer Engineering in Boğaziçi University. He was very interested in programming since high school but but he is not very interested in lectures so it is his sixth year in computer engineering. Another things he is interested in are his games. He spent almost exclusively his money for them. However it became an issue so he wanted to solve it, he is very good at a lot of programming language like C++ Phyton java etc. He made many web and mobile application but never turned this into money. Then he decided to became a free lancer but he wants a platform that provide him customers who is aware of value of his knowledge and also projects in his area. He is using freelancer system over his computer.
 ## User Scenario
-* First he has to sign up then she have to login.
+* First he has to sign up then he have to login.
 * Second he has to create a profile.
 * Third she should see projects which is related to his qualification which is given in his profile.
 * Then when he is interested in some projects he has to bid for them. 
