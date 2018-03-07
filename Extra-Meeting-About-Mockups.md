@@ -1,5 +1,6 @@
 The meeting was gathered after the presentation in class.
-Attendence is not compulsory
+
+Attendence is not compulsory.
 
 Location: A5 ,Computer Engineering Building(BM), Bogazici University North Campus
 
