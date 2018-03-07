@@ -1,4 +1,4 @@
-![Web Mokcup]
+
 ![](https://github.com/bounswe/bounswe2018group8/blob/master/Related/WebPage%205.png)
 ![](https://github.com/bounswe/bounswe2018group8/blob/master/Related/WebPage%207.png)
 ![](https://github.com/bounswe/bounswe2018group8/blob/master/Related/WebPage%208.png)
