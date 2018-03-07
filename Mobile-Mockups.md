@@ -25,7 +25,7 @@
 
 ![See bids](https://github.com/bounswe/bounswe2018group8/blob/master/Related/3.png)
 
-### She sees Mehmet Yiğit and that name sounds interesting to her,so she looks his profile:
+### She sees Mehmet Yiğit and that name sounds interesting to her,so she looks to his profile:
 ###  
 ###  
 ###  
@@ -36,7 +36,7 @@
 
 
 ### A great web developer Mehmet Yiğit has finished the project on time.
-### Now it's time for Melisa to pay him and rate him:
+### Now it's time for Melisa to pay to him and rate him:
 ###  
 ###  
 ### 
