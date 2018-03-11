@@ -25,7 +25,7 @@
 
 * **Rating** : A mechanism which helps users to evaluate another user.
 
-* **Messaging** : A mechanism with which freelancer and client can communicate privately.
+* **Messaging** : A mechanism with which freelancer and client will be able to communicate privately.
 
 * **Dashboard** : A collection of data displayed in a graphical layout.
 
@@ -61,7 +61,7 @@
          - A user shall have a profile page and he/she shall be able to enter his details, experiences and so on to his/her profile.
       * **1.2.1.3** Feedback
          * **1.2.1.3.1** Rating
-            - A client can rate the freelancer that works on the project after the client approves the project is ended
+            - A client shall be able to rate the freelancer that works on the project after the client approves the project is ended
          * **1.2.1.3.2** Comment
             - A user shall be able to leave a comment about his/her freelancer/client, after the project has been completed.
       * **1.2.1.4** Reporting
@@ -72,7 +72,7 @@
       * **1.2.1.6** Messaging
          - Freelancer and Client shall be able to communicate privately after agreeing on the job.
       * **1.2.1.7** Changing Mode 
-         - A user shall be to switch modes between Client Mode and Freelancer Mode.
+         - A user shall be able to switch modes between Client Mode and Freelancer Mode.
       * **1.2.1.8** Bidding
          - A freelancer shall be able to bid on an open project.
       * **1.2.1.9** Financial Transaction
