@@ -6,6 +6,9 @@ Melisa was born in Bursa she graduated from an high school in İstanbul. Current
 * Third she should see free lancers who are bidding for her project and their qualifications.
 * Then she should be able to visit profile of free lancers who bid her project give the project for  him/her.
 * At last she has to take the project and pay to the website and she should be able to rate and comment about free lancer.
+## Acceptance Criteria
+* As a client she wants to create a project and free lancers to bid for her project.
+* As a client she wants to see profile of free lancers and comment about them.
 ## Mehmet Yiğit
 Mehmet was born in Mersin and he spent her life in Mersin till he get into Computer Engineering in Boğaziçi University. He was very interested in programming since high school but but he is not very interested in lectures so it is his sixth year in computer engineering. Another things he is interested in are his games. He spent almost exclusively his money for them. However it became an issue so he wanted to solve it, he is very good at a lot of programming language like C++ Phyton java etc. He made many web and mobile application but never turned this into money. Then he decided to became a free lancer but he wants a platform that provide him customers who is aware of value of his knowledge and also projects in his area. He is using freelancer system over his computer.
 ## User Scenario
@@ -15,6 +18,10 @@ Mehmet was born in Mersin and he spent her life in Mersin till he get into Compu
 * Then when he is interested in some projects he has to bid for them. 
 * Then when client accept his bid, he should be transferred a page where he can upload the project.
 * At last after he delivered project he get paid and he should be able to comment and rate.
+## Acceptance Criteria
+* As a free lancer he wants to create a profile where he can inform about his qualification.
+* As a free lancer he wants to see projects which is related to his experiences.
+* As a free lancer when he is interested in projects he wants to bid for them.
 ### Sami Şükrü Sayın
 Sami Şükrü Sayın was born in Ankara, 1964. He is a retired colonel and he wanted to open a restaurant which especially specialized at meatballs. He planned with his friends at army everything and they opened it in Sultanahmet. They became quite popular in area but still other than the people of the region nobody haven't heard them. A friend of Sami advised him to be a part of yemeksepeti but Sami is so stingy to give them commission and he is a bit paranoiac he doesn't trust them either.Then his friend advised him to hire a free lancer to make his own website he did not trust that too. However after he learnt about recommendation system and reliability of free lancer website he decided to give it a shot. He is using freelancer system over his computer.
 ## User Scenario
@@ -23,3 +30,6 @@ Sami Şükrü Sayın was born in Ankara, 1964. He is a retired colonel and he wa
 * Third he should see free lancers who are bidding for his project and their qualifications.
 * Then he should be able to visit profile of free lancers who bid his project give the project for  him/her.
 * At last he has to take the project and pay to the website and he should be able to rate and comment about free lancer.
+## Acceptance Criteria
+* As a client he wants to create a project and free lancers to bid for his project.
+* As a client he wants to see profile of free lancers and comment about them and their background safety is the most important priority for him.
