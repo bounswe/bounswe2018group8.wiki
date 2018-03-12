@@ -33,68 +33,74 @@
 ##  1. Functional Requirements
 * **1.1** System Requirements
    * **1.1.1** Search Engine
-      * **1.1.1.1** Semantic Search
-         - Semantic tagging shall be used for description of posts. Wikidata API may be utilized.
-      * **1.1.1.2**  Filtered Search
-         - The search engine shall support filtering by category and price.
-   * **1.1.2** Project Creation Mechanism
-      - The system shall allow clients to create projects.
-   * **1.1.3** Bidding Mechanism
-      - There shall be a bidding mechanism such that the biddings of the freelancer shall only be seen by the corresponding client.
-   * **1.1.4** Freelancer Client Interaction
-      - There shall be an embedded messaging mechanism between the freelancer and the client through out the project development. This mechanism shall be disabled once the project is completed.
-   * **1.1.5** Recommendation System
-      - There shall be a recommendation mechanism which provides functionalities both for freelancers and clients. 
-      - The freelancers shall be recommended new projects based on previously completed projects, interest areas and fee.
-      - The clients shall be recommended freelancers based on shared project participation, project content and specifications.
-   * **1.1.6** Notification System
-      - Any change in the project description shall be notified to freelancers who made a bid on the project.
+      * **1.1.1.1** Semantic Search  
+          Semantic tagging shall be used for description of posts. Wikidata API may be utilized.
+      * **1.1.1.2**  Filtered Search  
+          The search engine shall support filtering by category and price.
+   * **1.1.2** Project Creation Mechanism  
+       The system shall allow clients to create projects.
+   * **1.1.3** Bidding Mechanism  
+       There shall be a bidding mechanism such that the biddings of the freelancer shall only be seen by the corresponding client.
+   * **1.1.4** Freelancer Client Interaction  
+       There shall be an embedded messaging mechanism between the freelancer and the client through out the project development. This mechanism shall be disabled once the project is completed.
+   * **1.1.5** Recommendation System  
+      There shall be a recommendation mechanism which provides functionalities both for freelancers and clients. 
+      * **1.1.5.1** The freelancers shall be recommended new projects based on previously completed projects, interest areas and fee.
+      * **1.1.5.2** The clients shall be recommended freelancers based on shared project participation, project content and specifications.
+   * **1.1.6** Notification System  
+       * **1.1.6.1** Any change in the project description shall be notified to freelancers who made a bid on the project.
+       * **1.1.6.2** All user types shall be notified when their account balance changes.
    * **1.1.7** Browsing
-      - A user shall be able to view the public projects on the home page.
-      - A client shall be able to view the recommended freelancers.
-      - A freelancer shall be able to view the recommended projects.
+      * **1.1.7.1** A user shall be able to view the public projects on the home page.
+      * **1.1.7.2** A client shall be able to view the recommended freelancer profiles.
+      * **1.1.7.3** A freelancer shall be able to view the recommended projects.
 * **1.2** User Requirements
    * **1.2.1** Registered User Requirements
-      * **1.2.1.1** Project Creation
-         - A user shall be able to create a project with providing the necessary information at least description, heading and attachments.
-      * **1.2.1.2** Profile Creation
-         - A user shall have a profile page and he/she shall be able to enter his details, experiences and so on to his/her profile.
+      * **1.2.1.1** Project Creation  
+          A user shall be able to create a project.  
+          * **1.2.1.1.1** Project creation shall require a project description, and categorization of the project.
+      * **1.2.1.2** Profile Creation  
+          A user shall have a profile page and he/she shall be able to enter his/her details, experiences and so on to his/her profile.
       * **1.2.1.3** Feedback
-         * **1.2.1.3.1** Rating
-            - A client shall be able to rate the freelancer that works on the project after the client approves the project is ended
-         * **1.2.1.3.2** Comment
-            - A user shall be able to leave a comment about his/her freelancer/client, after the project has been completed.
-      * **1.2.1.4** Reporting
-         - A user shall be able to report the other after he/she encounters an inconvenience.
-      * **1.2.1.5** Searching
-         - The user shall be able to search a project with a given set of keywords
-         - The system shall be able to provide a search mechanism that sorts the results according to the similarities with the provided search keywords
-      * **1.2.1.6** Messaging
-         - Freelancer and Client shall be able to communicate privately after agreeing on the job.
-      * **1.2.1.7** Changing Mode 
-         - A user shall be able to switch modes between Client Mode and Freelancer Mode.
-      * **1.2.1.8** Bidding
-         - A freelancer shall be able to bid on an open project.
-      * **1.2.1.9** Financial Transaction
-         - A user shall be able to load money to his/her account.
-      * **1.2.1.10** Project Submission
-         - A freelancer shall be able to submit his/her project
-      * **1.2.1.11** Freelancer Selection
-         - A client shall be able to select the freelancer who has made a bid to his/her project.
+         * **1.2.1.3.1** Rating  
+             A client shall be able to rate the freelancer that works on the project after the client approves the project is ended.
+         * **1.2.1.3.2** Comment  
+             A user shall be able to leave a comment about his/her freelancer/client, after the project has been completed.
+      * **1.2.1.4** Reporting  
+          * **1.2.1.4.1** A user shall be able to report other users after he/she encounters an inconvenience.  
+          * **1.2.1.4.2** A user shall be able to report projects after he/she encounters an inconvenience.
+      * **1.2.1.5** Searching  
+         * **1.2.1.5.1** The user shall be able to search a project with a given set of keywords.
+         * **1.2.1.5.2**  The system shall be able to provide a search mechanism that sorts the results according to the similarities with the provided search keywords.
+      * **1.2.1.6** Messaging  
+          Freelancer and Client shall be able to communicate privately after agreeing on the job.
+      * **1.2.1.7** Changing Mode  
+          A user shall be able to switch modes between Client Mode and Freelancer Mode.
+      * **1.2.1.8** Bidding  
+          A freelancer shall be able to bid on an open project.
+      * **1.2.1.9** Financial Transaction   
+          * **1.2.1.9.1** A user shall be able to load money to his/her account.
+          * **1.2.1.9.2** A client shall be able to send money to the arranged freelancer.
+      * **1.2.1.10** Project Submission  
+          A freelancer shall be able to submit his/her project to a client's storage.  
+          * **1.2.1.10.1** The client storage should be able to accept submissions up to 5 MBs of data.
+      * **1.2.1.11** Freelancer Selection  
+          * **1.2.1.11.1** A client shall be able to select a freelancer among the users that made a bid to his/her project.  
+          * **1.2.1.11.2** A client shall be able to select a freelancers bid if there is sufficient funds in his/her account.
    * **1.2.2** Non Registered User Requirements
-      * **1.2.2.1** Signing Up
-         - A non-registered user shall be able to sign up to the service.
-      * **1.2.2.2** Login
-         - A guest user shall be able to enter the system with his/her username and password.
-      * **1.2.2.3** Visibility
-         - A non-registered user shall be able to see limited number of projects then requested to sign up.
+      * **1.2.2.1** Signing Up  
+          A non-registered user shall be able to sign up to the service.
+      * **1.2.2.2** Login  
+          A guest user shall be able to enter the system with his/her username and password.
+      * **1.2.2.3** Visibility  
+          A non-registered user shall be able to see limited number of projects then requested to sign up.
    * **1.2.3** Admin
-      * **1.2.3.1** Examining Reports
-         - An Admin shall be able to examine reports that have been send by registered users.
-      * **1.2.3.2** Control Dashboard
-         - An Admin shall be able to control dashboard.
-      * **1.2.3.3** Blocking
-         - An Admin shall be able to block some registered users' some or all activities or their profile who violate some certain rules.
+      * **1.2.3.1** Examining Reports  
+          An Admin shall be able to examine reports that have been send by registered users.
+      * **1.2.3.2** Control Dashboard  
+          An Admin shall be able to control dashboard.
+      * **1.2.3.3** Blocking  
+          An Admin shall be able to block some registered users' some or all activities or their profile who violate some certain rules.
 
 
 
@@ -120,4 +126,3 @@
 
 
 ***
-
