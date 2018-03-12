@@ -5,7 +5,7 @@
 * dependency is added.
 
 
-* **Additional features in v1.1**
+**Additional features in v1.1**
 *Member assignments are fixed
 *Enumerating the milestones
 *Fixing the duplicates in plan
