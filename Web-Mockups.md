@@ -1,32 +1,3 @@
-## User Scenario 1(Melisa Erdem _Mobile Client_ )
-
-First she has to sign up then she have to login.
-
-
-![](https://raw.githubusercontent.com/bounswe/bounswe2018group8/master/Related/1.png)
-
-Second she has to create project.
-
-
-![](https://raw.githubusercontent.com/bounswe/bounswe2018group8/master/Related/2.png)
-
-
-Third she should see free lancers who are bidding for her project and their qualifications.
-
-
-![](https://raw.githubusercontent.com/bounswe/bounswe2018group8/master/Related/3.png)
-
-
-Then she should be able to visit profile of free lancers who bid her project give the project for him/her.
-
-
-![](https://raw.githubusercontent.com/bounswe/bounswe2018group8/master/Related/4.png)
-
-
-At last she has to take the project and pay to the website and she should be able to rate and comment about free lancer.
-
-
-![](https://raw.githubusercontent.com/bounswe/bounswe2018group8/master/Related/5.png)
 
 ## User Scenario 2(Mehmet Yiğit _Free Lancer_ )
 First he has to sign up then she have to login.
