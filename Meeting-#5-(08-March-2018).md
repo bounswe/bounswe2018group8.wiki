@@ -16,7 +16,7 @@ Time: 18:00-19:00
 * Kübra ERYILMAZ
 * Abdurrahim ESKİN
 * Selim KARADUMAN
-*Yaman KINDAP
+* Yaman KINDAP
 
 ## Summary of Meeting
 *Reviewing and improving personas and mock-ups.
