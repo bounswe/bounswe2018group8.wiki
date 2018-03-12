@@ -1,6 +1,6 @@
 # [Project_plan.pod - V1.2](https://github.com/bounswe/bounswe2018group8/blob/master/CMPE352_ProjectPlan_V1.2.pod)
 
-* **Additional features in v1.2**
+**Additional features in v1.2**
 * kept up-to-dated
 
 
