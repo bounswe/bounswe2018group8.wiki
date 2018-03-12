@@ -6,11 +6,11 @@
 
 
 **Additional features in v1.1**
-*Member assignments are fixed
-*Enumerating the milestones
-*Fixing the duplicates in plan
-*Adding revise of tasks.
-*Determining dependency among tasks. 
+* Member assignments are fixed
+* Enumerating the milestones
+* Fixing the duplicates in plan
+* Adding revise of tasks.
+* Determining dependency among tasks. 
 * Predicting and adjusting the required timing of tasks. 
 
 # [Project_plan.pdf - V1.2](https://github.com/bounswe/bounswe2018group8/blob/master/352-%20Project%20Plan-v1.2.pdf)
