@@ -7,9 +7,7 @@ Date: 08.03.2018
 Time: 18:00-19:00
 
 ###  Agenda of Meeting #5
-*
-*
-
+* The main goal of this meeting is improving our assignments till this week according to feedback that has given to us last week.
 
 ###  Attendees
 *Orkan AKISÜ
