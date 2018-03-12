@@ -19,8 +19,8 @@ Time: 18:00-19:00
 * Yaman KINDAP
 
 ## Summary of Meeting
-*Reviewing and improving personas and mock-ups.
-*Updating previous wiki page, project plan, requirements.
+* Reviewing and improving personas and mock-ups.
+* Updating previous wiki page, project plan, requirements.
 
 ## Tasks Table
 Member | Job | Deadline |
