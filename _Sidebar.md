@@ -13,6 +13,7 @@
 * [Project Description](https://github.com/bounswe/bounswe2018group8/blob/master/Related/FreelancerProjectDescription.pdf)
 * [Project Requirements](https://github.com/bounswe/bounswe2018group8/wiki/Requirements)
 * [Project Plan](https://github.com/bounswe/bounswe2018group8/wiki/Project_Plan)
+* [Class Diagram](https://github.com/bounswe/bounswe2018group8/wiki/Class-Diagram)
 ## Assignments
 * [Research](https://github.com/bounswe/bounswe2018group8/wiki/Research)
 
