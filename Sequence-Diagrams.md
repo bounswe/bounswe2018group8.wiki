@@ -1,7 +1,14 @@
 ![1](https://github.com/bounswe/bounswe2018group8/blob/master/sequenceDiagram/registration.jpeg)
 ###
-![2](https://github.com/bounswe/bounswe2018group8/blob/master/sequenceDiagram/searchJob.jpeg)
+![2](https://github.com/bounswe/bounswe2018group8/blob/master/sequenceDiagram/create_job.png)
 ###
-![3](https://github.com/bounswe/bounswe2018group8/blob/master/sequenceDiagram/searchUser.jpeg)
+![3](https://github.com/bounswe/bounswe2018group8/blob/master/sequenceDiagram/bidding.png)
 ###
+![4](https://github.com/bounswe/bounswe2018group8/blob/master/sequenceDiagram/interaction.png)
+###
+![5](https://github.com/bounswe/bounswe2018group8/blob/master/sequenceDiagram/searchJob.jpeg)
+###
+![6](https://github.com/bounswe/bounswe2018group8/blob/master/sequenceDiagram/searchUser.jpeg)
+###
+![7](https://github.com/bounswe/bounswe2018group8/blob/master/sequenceDiagram/complication_of_job.png)
 ###
