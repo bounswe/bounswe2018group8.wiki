@@ -34,6 +34,7 @@
 * [Extra Meeting](https://github.com/bounswe/bounswe2018group8/wiki/Extra-Meeting-About-Mockups)
 * [Meeting #5](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%235-(08-March-2018))
 * [Meeting #6](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%236)
+* [Meeting #7](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%237)
 ## Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2018group8/wiki/Communication-Plan)
 
