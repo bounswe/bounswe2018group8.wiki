@@ -50,7 +50,7 @@ Precondition: Being a user as a client and opened a project before.
 ## Steps:
 1. User enters the project from profile page.
 2. Sees the bidding(s) for project in the table.
-3.Choose the freelancer’s bidding on the table.
+3. Choose the freelancer’s bidding on the table.
 4.Freelancer approved the acceptance.
 ### Postcondition:
 The project will be started and the freelancer has to complete the project until the deadline.
