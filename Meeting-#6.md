@@ -22,4 +22,4 @@ Time: 18:00-19:00
 Member | Job | Deadline |
 :---: | :---: | :---: |
 Abdullah COŞKUN | Documenting meeting notes |  18.03.2018 - 23:59 |
-Yaman KINDAP and Selim Karaduman | Creatin the class diagram over the decisions in the meeting |  20.03.2018 - 23:59 |
+Yaman KINDAP and Selim Karaduman | Creating the class diagram over the decisions in the meeting |  20.03.2018 - 23:59 |
