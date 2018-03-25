@@ -1,6 +1,5 @@
 # Use Case 1
 Actor: User
-
 Goal: To create a new project
 Precondition: Being user as a client
 ## Steps:
