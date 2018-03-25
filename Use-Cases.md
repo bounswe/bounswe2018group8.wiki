@@ -32,110 +32,109 @@ Precondition: Being a user as a client and opened a project to bidding
 4. User clicks "Save" button.
 ### Postcondition:
 The system alters the project from the client’s page and if there is/are (a) bidding(s) for that project will altered.
-Use Case 4
+# Use Case 4
 Actor: User
 Goal: To edit personal page
 Precondition: Being an user.
-Steps:
+## Steps:
 1. User enters user homepage
 2. User clicks the "edit profile" button.
 3. User modifies the profile information.
 4. User clicks "save" button.
-Postcondition:
+### Postcondition:
 The system updates the profile information of user.
-Use Case 5
+# Use Case 5
 Actor: User.
 Goal: To accept a bidding for a project
 Precondition: Being a user as a client and opened a project before.
-Steps:
+## Steps:
 1. User enters the project from profile page.
 2. Sees the bidding(s) for project in the table.
 3.Choose the freelancer’s bidding on the table.
 4.Freelancer approved the acceptance.
-Postcondition:
+### Postcondition:
 The project will be started and the freelancer has to complete the project until the deadline.
-Use Case 6
+# Use Case 6
 Actor: User.
 Goal: To see available projects
 Precondition: Being a user as a freelancer.
-Steps:
+## Steps:
 1. User chooses the project type in the search page.
 2. User clicks the search button.
 3. Sees the available projects on the page.
-Postcondition:
+### Postcondition:
 Freelancer can choose a project and make a bidding for that project to its client.
-Use Case 7
+# Use Case 7
 Actor: User.
 Goal: To open a bidding for a project.
 Precondition: Being user as a freelancer.
-Steps:
+## Steps:
 1. User chooses a project on the search page.
 2. User clicks “Open a Bidding” button.
 3. User selects the amount of money for this project
 4.User clicks the save button.
-Postcondition:
+### Postcondition:
 The bidding for that project will be on the project’s bidding table.
-Use Case 8
+# Use Case 8
 Actor: User.
 Goal: To cancel a bidding.
 Precondition: Being a user as a freelancer and having a bidding for a project.
-Steps:
+## Steps:
 1. User clicks the personal page and sees biddings.
 2. User clicks the biddings on the table
-.
 3. User clicks "Cancel Bidding” button.
-Postcondition:
+### Postcondition:
 The bidding of the freelancer will be altered from the client’s project table.
-Use Case 9
+# Use Case 9
 Actor: User
 Goal: To see the assessments of both freelancers and clients
 Precondition: none
-Steps:
+## Steps:
 1. User enters the other user’s profile page.
 2. User clicks the old jobs and see the assessments of other user.
-Postcondition:
+### Postcondition:
 The users can have detailed information about other users.
-Use Case 10
+# Use Case 10
 Actor: User
 Goal: To choose payment options of the projects
 Precondition: Being a user as a client and assigned a project from to freelancer and freelancer has uploaded the project before deadline.
-Steps:
+## Steps:
 1. Client controls the project and verify it.
 2. Client approves the project’s completion.
 3. Client chooses payment option.
 4. Client makes comment about freelancer and projects.
-Postcondition:
+### Postcondition:
 That comment will be on the freelancer’s profile page.
-Use Case 11
+# Use Case 11
 Actor: User
 Goal: To follow another user.
 Precondition: The client or freelancer should not follow the other user yet.
-Steps:
+## Steps:
 1. The user, enters to the other user's profile.
 2. The user clicks "follow" button.
-Postcondition:
+### Postcondition:
 The user will follow the other user.
-Use Case 12
+# Use Case 12
 Actor: User
 Goal: To postpone deadline
 Precondition: The user as a freelancer has taken a project but could not be able to finish that project on time 
-Steps:
+## Steps:
 1. The user enters their profile or their project page
 2. The user clicks "Project Option" button.
 3. The user chooses postpone time on project option.
 4. The user clicks "confirm" button.
-Postcondition:
+### Postcondition:
 If the freelancer postpones the deadline client will have information about it and according to postpone time, the payment which will be given from the client to the freelancer will diminish.
-Use Case 13
+# Use Case 13
 Actor: Admin
 Goal: To kick a user from the system.
 Precondition: none
-Steps:
+## Steps:
 1. There is a complaint or fraud reports about a client or a freelancer.
 2. The users have reaction against these users.
 3. The admin will enter the user’s page. 
 4. The admin clicks "Security" button.
 5. The admin clicks “Ban this account” selection. 
-Postcondition:
+### Postcondition:
 If there is a problem about security or job trustworthiness the other users notify that and give a report to the admin, the swindlers will be kicked out the system by the admin.
 
