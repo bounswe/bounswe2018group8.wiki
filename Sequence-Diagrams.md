@@ -19,3 +19,5 @@
 ## Completion of Job
 ![7](https://github.com/bounswe/bounswe2018group8/blob/master/sequenceDiagram/complication_of_job.png)
 ###
+## Recommendation
+![8](https://github.com/bounswe/bounswe2018group8/blob/master/sequenceDiagram/recommendation.png)
