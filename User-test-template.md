@@ -15,4 +15,7 @@
 
 **Related Requirements:**
 
-**Preconditions:** 
+**Preconditions:**
+## Table
+Steps |	Test Steps   |	Test Data    |	Expected Data   |  Actual Output| 
+:---: | :---: | :---: | | :---: | :---: | 
