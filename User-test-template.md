@@ -17,5 +17,5 @@
 
 **Preconditions:**
 ## Table
-Steps |	Test Steps   |	Test Data    |	Expected Data   |  Actual Output| 
-:---: | :---: | :---: | | :---: | :---: | 
+Steps  | 	Test Steps  |  Test Data    | 	Expected Data    |   Actual Output| 
+:---: | :---: | :---: | :---: | :---: | 
