@@ -1,18 +1,18 @@
 # Test Case ID:
 **Test Priority:**
 
-Test Scenario:
+**Test Scenario:**
 
-Test Purpose: 
+**Test Purpose:** 
 
-Designed by: 
+**Designed by:** 
 
-Design date: 
+**Design date:** 
 
-Executed by:
+**Executed by:**
 
-Execution date:
+**Execution date:**
 
-Related Requirements:
+**Related Requirements:**
 
-Preconditions: 
+**Preconditions:** 
