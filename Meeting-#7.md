@@ -1,4 +1,4 @@
-The meeting took place at 17.00 in Friday.
+The meeting took place at 17.00 on Friday.
 
 Location: A5 ,Computer Engineering Building(BM), Bogazici University North Campus
 
@@ -26,4 +26,4 @@ Member | Job | Deadline |
 :---: | :---: | :---: |
 Abdürrahim Eskin | Creating the use cases |  24.03.2018 - 23:59 |
 Kübra Eryılmaz and İsmet Dağlı | Creating the sequence diagrams over the decisions in the meeting |  24.03.2018 - 23:59 |
-Abdullah COŞKUN | Documenting meeting notes |  24.03.2018 - 23:59 |
+Abdullah Coşkun | Documenting meeting notes |  24.03.2018 - 23:59 |
