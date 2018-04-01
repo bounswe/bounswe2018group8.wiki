@@ -16,6 +16,7 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2018group8/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group8/wiki/Sequence-Diagrams)
 * [Use Cases](https://github.com/bounswe/bounswe2018group8/wiki/Use-Case-Scenarios)
+* [Test Cases](https://github.com/bounswe/bounswe2018group8/wiki/Test-Cases)
 ## Assignments
 * [Research](https://github.com/bounswe/bounswe2018group8/wiki/Research)
 
