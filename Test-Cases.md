@@ -1,3 +1,41 @@
+# Test Case ID:SIGN UP
+**Title:** Registration
+
+**Test Priority:** High
+
+**Test Scenario:** A guest user wants to sign up as a free lancer or a client.
+
+**Test Purpose:** To test if registration mechanism and remembering registered user mechanism works perfectly.
+
+**Designed by:** Abdullah Coşkun
+
+**Design date:** 30/03/18
+
+**Executed by:** -
+
+**Execution date:** -
+
+**Related Requirements:** 1.2.2.1 Signing Up
+
+**Preconditions:** 
+1. User is not logged in.
+1. Password should be longer than 8 character and contains at least one number one special character.
+1. Email should be valid.
+
+## Table
+Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
+:---: | :---: | :---: | :---: | :---: | 
+1|Guest User opens Sign Up page||Sign up page will appear||
+2|Guest User types email |"mehmet_yigit@gmail.com"|valid||
+3|Guest User types password|5801a.38|valid||
+4|Guest User clicks sign up||Registration is completed||
+Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
+:---: | :---: | :---: | :---: | :---: | 
+1|Guest User opens Sign Up page||Sign up page will appear||
+2|Guest User types email |"mehmet_yigit"|not valid||
+3|Guest User types password|588|not valid||
+4|Guest User clicks sign up||Registration is not completed||
+
 # Test Case ID:BIDDING
 **Test Priority:** High
 
@@ -21,7 +59,7 @@
 1. The client has opened the project for bidding
 
 ## Table
-Steps  | 	Test Steps  |  Test Data    | 	Expected Data    |   Actual Output| 
+Steps  | Steps of Testing   |  Test Data    | 	Expected Output    |   Actual Output| 
 :---: | :---: | :---: | :---: | :---: | 
 1|Freelancer clicks "Bid For the Project" button||Bidding page will appear||
 2|Freelancer gives his/her plan to complete the work|"Hello I am X and i can finish this project on time because..."|||
@@ -50,7 +88,7 @@ Steps  | 	Test Steps  |  Test Data    | 	Expected Data    |   Actual Output|
 1. Client has at least one job that freelancer is currently working on. 
 
 ## Table
-Steps  | 	Test Steps  |  Test Data    | 	Expected Data    |   Actual Output| 
+Steps  | Steps of Testing   |  Test Data    | 	Expected Output    |   Actual Output| 
 :---: | :---: | :---: | :---: | :---: | 
 1|Freelancer presses the Interact button on the Client's page|(The Interaction has not been started before)|A chat page appears||
 2|Freelancer sends a text message|"Hello ! "|The text message is received on the Client's end||
@@ -60,4 +98,5 @@ Steps  | 	Test Steps  |  Test Data    | 	Expected Data    |   Actual Output|
 6|Client sends a text message|"Hello ! "|The text message is received on the Freelancer's end||
 7|Client sends a file|file.fl (<=25 MB)|The file is received on the Freelancer's end||
 8|Client sends a file|file.fl (>25 MB)|Error is given to the Client due to the big size of the file||
+
 
