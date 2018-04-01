@@ -9,10 +9,6 @@
 
 **Design date:** 
 
-**Executed by:**
-
-**Execution date:**
-
 **Related Requirements:**
 
 **Preconditions:**
