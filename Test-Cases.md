@@ -29,6 +29,7 @@ Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Outp
 2|Guest User types email |"mehmet_yigit@gmail.com"|valid||
 3|Guest User types password|5801a.38|valid||
 4|Guest User clicks sign up||Registration is completed||
+
 Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
 :---: | :---: | :---: | :---: | :---: | 
 1|Guest User opens Sign Up page||Sign up page will appear||
