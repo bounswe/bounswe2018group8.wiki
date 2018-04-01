@@ -13,6 +13,6 @@
 
 **Preconditions:**
 ## Table
-Steps  | 	Test Steps  |  Test Data    | 	Expected Data    |   Actual Output| 
+Steps  | Steps of Testing  |  Test Data    | 	Expected Data    |   Actual Output| 
 :---: | :---: | :---: | :---: | :---: | 
 aa|aaa|aaaa|aaaaa|aaaaaa|
