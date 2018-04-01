@@ -35,7 +35,7 @@ Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Outp
 1|Guest User opens Sign Up page||Sign up page will appear||
 2|Guest User types email |"mehmet_yigit"|not valid||
 3|Guest User types password|588|not valid||
-4|Guest User clicks sign up||Registration is not completed||
+4|Guest User clicks sign up||"Registration is not completed please check if your email and password is valid"||
 
 # Test Case ID:Creation of Job
 **Title:** Job Creation
@@ -67,6 +67,13 @@ Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Outp
 2|Client enters description |"I need a website where I can sell my jewellery ..."|valid||
 3|Client enters qualifications |"Web designing, Html ..."|valid||
 4|Client clicks create ||"Job Creation is completed click here to see freelancers who bids on this project"||
+
+Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
+:---: | :---: | :---: | :---: | :---: | 
+1|Client opens job creation page||Job creation page will appear||
+2|Client enters description |" "|not valid||
+3|Client enters qualifications |"jsva Asembly"|not valid because of mistype||
+4|Client clicks create ||"Job Creation is not completed please check description and qualification part"||
 
 # Test Case ID:BIDDING
 **Test Priority:** High
