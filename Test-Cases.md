@@ -179,7 +179,7 @@ Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Outp
 
 **Test Priority:** Medium
 
-**Test Scenario:** A customer wants to search for a freelancer.
+**Test Scenario:** A client wants to search for a freelancer.
 
 **Test Purpose:** To test if searching engine works correctly for filtered search.
 
@@ -195,7 +195,7 @@ Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Outp
 
 **Preconditions:** 
 1. User is logged in.
-1. User has switched to the Customer Mode.
+1. User has switched to the Client Mode.
 1. The client has opened searching page.
 
 ## Table
@@ -231,9 +231,8 @@ Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Outp
 **Related Requirements:** 1.2.1.3.1 Rating, 1.2.1.3.2 Comment
 
 **Preconditions:** 
-1. Two registered user, one freelancer and one client
-1. Formerly created project
-1. Having sufficient money in client account to take the job 
+1. Two registered user is logged in, one freelancer mode and one client mode.
+1. A formerly created project.
 
 ## Table
 Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
@@ -271,13 +270,13 @@ Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Outp
 **Related Requirements:** 1.1.5 Recommendation System
 
 **Preconditions:** 
-1. Registered or guest user
-1. Latest visited content list
+1. Guest user is not logged in.
+1. Latest visited content list is available.
 
 ## Table
 Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
 :---: | :---: | :---: | :---: | :---: | 
-1|Guest User opens the login page||Login page will appear||
+1|Guest User opens the login page || Login page will appear||
 2|Guest User types email and password |"ID: mehmet_yigit@gmail.com PW: 5801a.38"|valid||
 3|Guest User click the login page ||succesful login||
 4|The system requests the latest content list||Recommendant contents are displayed at homepage||
