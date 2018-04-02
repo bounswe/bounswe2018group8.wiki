@@ -248,7 +248,7 @@ Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Outp
 Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
 :---: | :---: | :---: | :---: | :---: | 
 1|Freelancer sets the status of project as finished|| Job is done ||
-2|Client gets the status of project || Checking the money of client||
+2|Client gets the status of project || Job is avaiable||
 3|The client doesn't have enough money || "Error: dont have enough money to get job||
 
 # Test Case ID: Recommendation System
