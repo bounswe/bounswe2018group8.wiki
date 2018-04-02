@@ -138,4 +138,77 @@ Steps  | Steps of Testing   |  Test Data    | 	Expected Output    |   Actual Out
 7|Client sends a file|file.fl (<=25 MB)|The file is received on the Freelancer's end||
 8|Client sends a file|file.fl (>25 MB)|Error is given to the Client due to the big size of the file||
 
+# Test Case ID:SEARCHJOB
+
+**Test Priority:** High
+
+**Test Scenario:** A freelancer wants to search for a job.
+
+**Test Purpose:** To test if searching engine works correctly for both semantic search and filtered search.
+
+**Designed by:** Kübra Eryılmaz
+
+**Design date:** 1/04/18
+
+**Executed by:** -
+
+**Execution date:** -
+
+**Related Requirements:** 1.1.1.1 Semantic Search, 1.1.1.2 Filtered Search, 1.1.7.3, 1.2.1.5.1, 1.2.1.5.2 
+
+**Preconditions:** 
+1. User is logged in.
+1. User has switched to the Freelancer Mode.
+1. The freelancer has opened searching page.
+
+## Table
+Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
+:---: | :---: | :---: | :---: | :---: | 
+1|Freelancer opens Search page||Search page will appear||
+2|Freelancer types some tags |"machinelearning", "Android"|Semantic tagging recommends some related tags like "datascience", "deeplearning" , "mobile" ||
+3|Freelancer clicks recommended tags|| Semantic tagging recommends some other related tags "ai", "machine", "learning" ||
+4|Freelancer clicks search button||Jobs which tagged with "machinelearning", "Android", "datascience", "deeplearning", "mobile" shows up sorted by users past interests||
+
+Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
+:---: | :---: | :---: | :---: | :---: | 
+1|Freelancer opens Search page||Search page will appear||
+2|Freelancer choose some filters |deadline<23 Apr, price between 100$- 1000$|||
+3|Freelancer clicks search button||Jobs which holds filtering conditions shows up sorted by users past interests||
+
+# Test Case ID:SEARCHFREELANCER
+
+**Test Priority:** Medium
+
+**Test Scenario:** A customer wants to search for a freelancer.
+
+**Test Purpose:** To test if searching engine works correctly for filtered search.
+
+**Designed by:** Kübra Eryılmaz
+
+**Design date:** 1/04/18
+
+**Executed by:** -
+
+**Execution date:** -
+
+**Related Requirements:** 1.1.1.2 Filtered Search, 1.1.7.2, 1.2.1.5.2 
+
+**Preconditions:** 
+1. User is logged in.
+1. User has switched to the Customer Mode.
+1. The client has opened searching page.
+
+## Table
+Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
+:---: | :---: | :---: | :---: | :---: | 
+1|Client opens Search page||Search page will appear||
+2|Client writes a name |"Mr. Robot"|"there is no such user"|
+3|Client writes another name|"Elliot Alderson"|Link to all Elliot Aldersons' page||
+
+Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
+:---: | :---: | :---: | :---: | :---: | 
+1|Client opens Search page||Search page will appear||
+2|Client choose some filters |rate between 6-10|||
+3|Client clicks search button||Freelancers which holds filtering conditions shows up sorted by users past interaction||
+
 
