@@ -211,9 +211,47 @@ Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Outp
 2|Client choose some filters |rate between 6-10|||
 3|Client clicks search button||Freelancers which holds filtering conditions shows up sorted by users past interaction||
 
+# Test Case ID:Completion of Job
+**Title:** Completion of Job
 
+**Test Priority:** Medium
 
-# Test Case ID:SIGN UP
+**Test Scenario:** Both users want to give a feedback.
+
+**Test Purpose:** To test if delivery of project and giving feedback mechanism works perfectly.
+
+**Designed by:** İsmet Dağlı
+
+**Design date:** 02/04/2018
+
+**Executed by:** -
+
+**Execution date:** -
+
+**Related Requirements:** 1.2.1.3.1 Rating, 1.2.1.3.2 Comment
+
+**Preconditions:** 
+1. Two registered user, one freelancer and one client
+1. Formerly created project
+1. Having sufficient money in client account to take the job 
+
+## Table
+Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
+:---: | :---: | :---: | :---: | :---: | 
+1|Freelancer sets the status of project as finished|| Job is done ||
+2|Client gets the status of project when having enough money|| Downloading the job ||
+3|The client rates the freelancer and clicking the rate button || Adding rate the rate field of freelancer  ||
+4|The freelancer rates the client and clicking the rate button || Adding rate the rate field of client ||
+5|The client writes a comment and clicking the comment button|"It is done just like I order"|Adding comment the class of freelancer||
+6|The freelancer writes a comment and clicking the comment button |"paid in time"| Adding comment the class of client ||
+
+Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
+:---: | :---: | :---: | :---: | :---: | 
+1|Freelancer sets the status of project as finished|| Job is done ||
+2|Client gets the status of project when having enough money|| Downloading the job ||
+3|The client doesn't have enough money || "Error: dont have enough money to get job||
+
+# Test Case ID: Recommendation System
 **Title:** Recommendation
 
 **Test Priority:** High
@@ -250,47 +288,3 @@ Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Outp
 2|Guest User types email and password |"ID: mehmet_yigit PW: 5801a.38"|invalid||
 3|Guest User click the login page ||unsuccesful login||
 4|The system requests the latest double content list||Recommendant contents are displayed at homepage||
-
-
-# Test Case ID:Completion of Job
-**Title:** Completion of Job
-
-**Test Priority:** Medium
-
-**Test Scenario:** Both users want to give a feedback.
-
-**Test Purpose:** To test if delivery of project and giving feedback mechanism works perfectly.
-
-**Designed by:** İsmet Dağlı
-
-**Design date:** 02/04/2018
-
-**Executed by:** -
-
-**Execution date:** -
-
-**Related Requirements:** 1.2.1.3.1 Rating, 1.2.1.3.2 Comment
-
-**Preconditions:** 
-1. Two registered user, one freelancer and one client
-1. Formerly created project
-1. Having sufficient money in client account to take the job 
-
-## Table
-Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
-:---: | :---: | :---: | :---: | :---: | 
-1|Freelancer sets the status of project as finished|| Job is done ||
-2|Client gets the status of project when having enough money|| Downloading the job ||
-3|The client rates the freelancer |Clicking the rate button| Adding rate the rate field of freelancer  ||
-4|The freelancer rates the client|Clicking the rate button| Adding rate the rate field of freelancer ||
-5|The client writes a comment and clicking the comment button|"It is done just like I order"|Adding comment the class of freelancer||
-6|The freelancer writes a comment and clicking the comment button |"paid in time"| Adding comment the class of client ||
-
-Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
-:---: | :---: | :---: | :---: | :---: | 
-1|Freelancer sets the status of project as finished|| Job is done ||
-2|Client gets the status of project when having enough money|| Downloading the job ||
-3|The client rates the freelancer |Clicking the rate button| Adding rate the rate field of freelancer  ||
-4|The freelancer rates the client|Clicking the rate button| Adding rate the rate field of freelancer ||
-5|The client writes a comment and clicking the comment button|"It is done just like I order"|Adding comment the class of freelancer||
-6|The freelancer writes a comment and clicking the comment button |"paid in time"| Adding comment the class of client ||
