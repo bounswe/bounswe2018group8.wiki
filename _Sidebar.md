@@ -7,7 +7,6 @@
 * [Kübra Eryılmaz](https://github.com/bounswe/bounswe2018group8/wiki/K%C3%BCbra-Ery%C4%B1lmaz)
 * [Abdurrahim Eskin](https://github.com/bounswe/bounswe2018group8/wiki/Abdurrahim-ESK%C4%B0N)
 * [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap)
-* [Eray Sezgin](https://github.com/bounswe/bounswe2018group8/wiki/Eray-Sezgin)
 * [Selim Karaduman](https://github.com/bounswe/bounswe2018group8/wiki/Selim-Karaduman)
 ## Project
 * [Project Description](https://github.com/bounswe/bounswe2018group8/blob/master/Related/FreelancerProjectDescription.pdf)
