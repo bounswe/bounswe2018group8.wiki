@@ -2,10 +2,10 @@ The meeting took place at 18.00 on Wednesday.
 
 Location: A5 ,Computer Engineering Building(BM), Bogazici University North Campus
 
-Date: 04.40.2018
+Date: 04.04.2018
 
 Time: 18:00-19:30
-# Agenda of Meeting #8
+# Agenda of Meeting #9
 * This is an early meeting so the main goal of this meeting is to understand Implementation with Versioning and usage of	API. 
 * Deciding which environment we will use in this implementation.
 * Learn more about these concepts.
