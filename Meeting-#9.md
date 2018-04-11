@@ -2,7 +2,7 @@ The meeting took place at 18.00 on Wednesday.
 
 Location: A5 ,Computer Engineering Building(BM), Bogazici University North Campus
 
-Date: 29.03.2018
+Date: 04.40.2018
 
 Time: 18:00-19:30
 # Agenda of Meeting #8
@@ -23,5 +23,5 @@ Time: 18:00-19:30
 ## Tasks Table
 Member | Job | Deadline |
 :---: | :---: | :---: |
-Abdullah Coşkun| Documentation meeting #9 |  30.03.2018 - 23:59 |
-Every Team Member| Finding at least one idea and research about examples |  30.03.2018 - 23:59 |
+Abdullah Coşkun| Documentation meeting #9 |  09.04.2018 - 23:59 |
+Every Team Member| Finding at least one idea and research about examples |  05.04.2018 - 17:00 |
