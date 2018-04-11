@@ -9,6 +9,13 @@ Time: 17:00-18:30
 * The main goal of this meeting is deciding topics we can use.
 * Another basic goal of this meeting is assigning one topic for everyone.
 * Informing each other what we learned about API and implementation with versioning.
+## Attendees
+* İsmet Dağlı
+* Kübra Eryılmaz
+* Abdullah Coşkun
+* Abdurrahim Eskin
+* Selim Karaduman
+* Yaman Kındap
 ## Summary of Meeting
 * We talked about API and inform each other about API and implementation with versioning.
 * We came up with 11 ideas and assigning some of them to attendees .
