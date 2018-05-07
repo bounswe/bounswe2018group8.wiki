@@ -1,4 +1,5 @@
 # Milestone 1
+### Timeline 07.03.2018
 ## Beginning
 ### Deliverables
 * Update [READ.ME](https://github.com/bounswe/bounswe2018group8/blob/master/README.md)
