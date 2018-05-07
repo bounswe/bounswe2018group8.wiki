@@ -1,2 +1,7 @@
 # Milestone 1
-* Create [READ.ME](https://github.com/bounswe/bounswe2018group8/blob/master/README.md)
+* Update [READ.ME](https://github.com/bounswe/bounswe2018group8/blob/master/README.md)
+* Create [Communication Plan](https://github.com/bounswe/bounswe2018group8/wiki/Communication-Plan)
+* Create [Project Requirements](https://github.com/bounswe/bounswe2018group8/wiki/Requirements) 
+* Create [User Personas and Stories ](https://github.com/bounswe/bounswe2018group8/wiki/User-Personas-and-Scenarios)
+* Create [Web Mockups](https://github.com/bounswe/bounswe2018group8/wiki/Web-Mockups) 
+* Create [Mobile Mockups] (https://github.com/bounswe/bounswe2018group8/wiki/Mobile-Mockups) 
