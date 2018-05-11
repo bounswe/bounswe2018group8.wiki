@@ -13,11 +13,3 @@ Time: 18:00-19:00
 
 ## Summary of Meeting
 * The report should have a formal form with table of contents, introduction of team members, and all work done through out the semester. This includes learning git, github and twitter api.
-
-
-## Tasks Table
-Member | Job | Deadline |
-:---: | :---: | :---: |
-[INPUT] | [INPUT] | [INPUT] |
-[INPUT] | [INPUT] | [INPUT] |
-[INPUT] | [INPUT] | [INPUT] |
