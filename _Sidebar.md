@@ -44,8 +44,8 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2018group8/wiki/Communication-Plan)
 
 ## Milestone
-* [Milestone 1](https://github.com/bounswe/bounswe2018group8/wiki/Milestone-1)
-* [Milestone 2](https://github.com/bounswe/bounswe2018group8/wiki/Milestone-2)
+* [Milestone ](https://docs.google.com/document/d/1fhG860GPwQB0i-zWBgOv-OCJsqjvYOMeqIPgDWT1Mvo/edit#)
+
 
 ## Templates
 * [Meeting Template](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-Template)
