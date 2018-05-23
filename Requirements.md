@@ -42,7 +42,7 @@
    * **1.1.3** Bidding Mechanism  
        There shall be a bidding mechanism such that the biddings of the freelancer shall only be seen by the corresponding client.
    * **1.1.4** Freelancer Client Interaction  
-       There shall be an embedded messaging mechanism between the freelancer and the client through out the project development. This mechanism shall be disabled once the project is completed.
+       There shall be an embedded messaging mechanism between the freelancer and the client throughout the project development. This mechanism shall be disabled once the project is completed.
    * **1.1.5** Recommendation System  
       There shall be a recommendation mechanism which provides functionalities both for freelancers and clients. 
       * **1.1.5.1** The freelancers shall be recommended new projects based on previously completed projects, interest areas and fee.
@@ -96,11 +96,11 @@
           A non-registered user shall be able to see limited number of projects then requested to sign up.
    * **1.2.3** Admin
       * **1.2.3.1** Examining Reports  
-          An Admin shall be able to examine reports that have been send by registered users.
+          An admin shall be able to examine reports that have been send by registered users.
       * **1.2.3.2** Control Dashboard  
-          An Admin shall be able to control dashboard.
+          An admin shall be able to control dashboard.
       * **1.2.3.3** Blocking  
-          An Admin shall be able to block some registered users' some or all activities or their profile who violate some certain rules.
+          An admin shall be able to block some registered users' some or all activities or their profile who violate some certain rules.
 
 
 
