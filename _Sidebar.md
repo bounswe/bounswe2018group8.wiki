@@ -18,6 +18,7 @@
 * [Test Cases](https://github.com/bounswe/bounswe2018group8/wiki/Test-Cases)
 ## Assignments
 * [Research](https://github.com/bounswe/bounswe2018group8/wiki/Research)
+* [Twitter API](https://github.com/bounswe/bounswe2018group8/wiki/TwitterAPi)
 
 ## Planning
 * [User Personas and Scenarios](https://github.com/bounswe/bounswe2018group8/wiki/User-Personas-and-Scenarios)
