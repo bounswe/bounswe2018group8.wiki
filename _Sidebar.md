@@ -25,7 +25,7 @@
 * [Web Mockups](https://github.com/bounswe/bounswe2018group8/wiki/Web-Mockups)
 * [Mobile Mockups](https://github.com/bounswe/bounswe2018group8/wiki/Mobile-Mockups)
 
-## [Meeting Notes For 352](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-Notes)
+## [Meeting Notes](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-Notes)
 * [Meeting #1](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%231-(07-Feb-2018))
 * [Meeting #2](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%232-(14-Feb-2018))
    * [Meeting #2.1](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-2.1)
