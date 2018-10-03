@@ -73,19 +73,17 @@
          * **1.2.1.5.2**  The system shall be able to provide a search mechanism that sorts the results according to the similarities with the provided search keywords.
       * **1.2.1.6** Messaging  
           Freelancer and Client shall be able to communicate privately after agreeing on the job.
-      * **1.2.1.7** Changing Mode  
-          A user shall be able to switch modes between Client Mode and Freelancer Mode.
-      * **1.2.1.8** Bidding  
+      * **1.2.1.7** Bidding  
           A freelancer shall be able to bid on an open project.
-      * **1.2.1.9** Financial Transaction   
-          * **1.2.1.9.1** A user shall be able to load money to his/her account.
-          * **1.2.1.9.2** A client shall be able to send money to the arranged freelancer.
-      * **1.2.1.10** Project Submission  
+      * **1.2.1.8** Financial Transaction   
+          * **1.2.1.8.1** A user shall be able to load money to his/her account.
+          * **1.2.1.8.2** A client shall be able to send money to the arranged freelancer.
+      * **1.2.1.9** Project Submission  
           A freelancer shall be able to submit his/her project to a client's storage.  
-          * **1.2.1.10.1** The client storage should be able to accept submissions up to 5 MBs of data.
-      * **1.2.1.11** Freelancer Selection  
-          * **1.2.1.11.1** A client shall be able to select a freelancer among the users that made a bid to his/her project.  
-          * **1.2.1.11.2** A client shall be able to select a freelancers bid if there is sufficient funds in his/her account.
+          * **1.2.1.9.1** The client storage should be able to accept submissions up to 5 MBs of data.
+      * **1.2.1.10** Freelancer Selection  
+          * **1.2.1.10.1** A client shall be able to select a freelancer among the users that made a bid to his/her project.  
+          * **1.2.1.10.2** A client shall be able to select a freelancers bid if there is sufficient funds in his/her account.
    * **1.2.2** Non Registered User Requirements
       * **1.2.2.1** Signing Up  
           A non-registered user shall be able to sign up to the service.
