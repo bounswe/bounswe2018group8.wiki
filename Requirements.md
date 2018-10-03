@@ -1,7 +1,7 @@
 ## Glossary
 * **System** : The entire application with every feature, for both web and Android.
 
-* **Guest** : A person who is not signed in or signed up yet.
+* **Guest** : A person who is not signed in.
 
 * **User** : A person who is registered to the system.
 
