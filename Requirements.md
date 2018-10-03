@@ -87,10 +87,8 @@
    * **1.2.2** Non Registered User Requirements
       * **1.2.2.1** Signing Up  
           A non-registered user shall be able to sign up to the service.
-      * **1.2.2.2** Login  
-          A guest user shall be able to enter the system with his/her username and password.
-      * **1.2.2.3** Visibility  
-          A non-registered user shall be able to see limited number of projects then requested to sign up.
+      * **1.2.2.2** Visibility  
+          A non-registered user shall be able to see projects.
    * **1.2.3** Admin
       * **1.2.3.1** Examining Reports  
           An admin shall be able to examine reports that have been send by registered users.
