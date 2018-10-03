@@ -80,7 +80,7 @@
           * **1.2.1.8.2** A client shall be able to send money to the arranged freelancer.
       * **1.2.1.9** Project Submission  
           A freelancer shall be able to submit his/her project to a client's storage.  
-          * **1.2.1.9.1** The client storage should be able to accept submissions up to 5 MBs of data.
+          * **1.2.1.9.1** The client storage should be able to accept submissions up to a file size limit(will be determined later).
       * **1.2.1.10** Freelancer Selection  
           * **1.2.1.10.1** A client shall be able to select a freelancer among the users that made a bid to his/her project.  
           * **1.2.1.10.2** A client shall be able to select a freelancers bid if there is sufficient funds in his/her account.
