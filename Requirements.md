@@ -52,8 +52,7 @@
        * **1.1.6.2** All user types shall be notified when their account balance changes.
    * **1.1.7** Browsing
       * **1.1.7.1** A user shall be able to view the public projects on the home page.
-      * **1.1.7.2** A client shall be able to view the recommended freelancer profiles.
-      * **1.1.7.3** A freelancer shall be able to view the recommended projects.
+      * **1.1.7.2** A freelancer shall be able to view the recommended projects.
 * **1.2** User Requirements
    * **1.2.1** Registered User Requirements
       * **1.2.1.1** Project Creation  
