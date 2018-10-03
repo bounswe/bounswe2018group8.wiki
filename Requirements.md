@@ -57,7 +57,7 @@
    * **1.2.1** Registered User Requirements
       * **1.2.1.1** Project Creation  
           A user shall be able to create a project.  
-          * **1.2.1.1.1** Project creation shall require a project description, and categorization of the project.
+          * **1.2.1.1.1** Project creation shall require a project description, categorization of the project, deadline, minimum and maximum bid price.
       * **1.2.1.2** Profile Creation  
           A user shall have a profile page and he/she shall be able to enter his/her details, experiences and so on to his/her profile.
       * **1.2.1.3** Feedback
