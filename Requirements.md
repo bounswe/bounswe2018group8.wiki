@@ -29,7 +29,7 @@
 
 * **Dashboard** : A collection of data displayed in a graphical layout.
 
-* **Private Project** : Only the client who creates the project can see his/her own project.
+* **Private Project** : The project that is seen by the client who creates it.
 
 ##  1. Functional Requirements
 * **1.1** System Requirements
