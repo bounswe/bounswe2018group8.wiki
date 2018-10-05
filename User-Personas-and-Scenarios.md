@@ -75,4 +75,4 @@ Alex was born in 2000 in india. He was a very smart student and after finishing 
 * He took his first job and bought his plane ticket to istanbul.
 ## Acceptance Criteria
 * As a free lancer he wants to reach more customers so, created an impressive profile.
-* As a free lancer he wants to add his previous softwares as an annotation.
+* As a free lancer he added his previous softwares as an annotation.
