@@ -64,3 +64,15 @@ Pelinsu was born in Istanbul and she is currently a student in a college. She is
 * As a client she wants to create a project and free lancers to bid for her project.
 * As a client she wants to specify the details about the project. She wants to describe what she wants exactly, using pictures, text and annotations in her design.
 * As a client she wants to see profile of free lancers and comment about them.
+
+##Alex de Souza
+Alex was born in 2000 in india. He was a very smart student and after finishing high school, He decided to continue his university life in Istanbul. However, his family would not be able to provide him adequate support and he had to earn money. His father was a computer programmer in India and he had taught him a lot of software from his childhood. For this reason, he started to research some Freelancer works and reached this platform. He wanted to make a profile and make enough money before going to istanbul, but no one was looking at his profile. For this reason he understood that something was missing in his profile.
+##User Scenario
+*First of all he must sign up and login to the site.
+*He created his own profile.
+*He started to organize an impressive profile for taking adequate works so, he decided to add the application he wrote at the age of 15 for annottion and added his own mobile app 'sakızsepeti.com'.  
+*From now on he gained more advantage in customer searches and reached more customers.
+*He took his first job and bought his plane ticket to istanbul.
+## Acceptance Criteria
+* As a free lancer he wants to reach more customers so, created an impressive profile.
+* As a free lancer he wants to add his previous softwares as an annotation.
