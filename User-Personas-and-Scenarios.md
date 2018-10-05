@@ -33,3 +33,15 @@ Sami Şükrü Sayın was born in Ankara, 1964. He is a retired colonel and he wa
 ## Acceptance Criteria
 * As a client he wants to create a project and free lancers to bid for his project.
 * As a client he wants to see profile of free lancers and comment about them and their background safety is the most important priority for him.
+##  Rahmetullah Derviş
+Rahmetullah was born in Mardin and he graduated from an high school in Istanbul. Currently he is a graduate Computer Engineering student. He would like to earn money by using his embedded systems and android programming skills while studying his Master's degree program. After he tried to find a job at coorporates and startups which fit his specialities. However he failed and started to search freelance jobs. Then he encounters this freelancers platform. He is using mobile application to find a freelance job on this website. After a short time, he figured out that only a few clients looked his profile even his interests and qualifications are popular. Therefore, he decided to add/edit some information to his profile.
+## User Scenario
+* First he has to login to make some changes on profile page.
+* Second he has to open his profile page.
+* Third he should review his profile information and compare with other freelancers' profile pages in order to make his page better.
+* Then he decides to add some short summary text about him as an annotation and he adds "Game development ethusiast" to his profile. 
+* Then when any client looks his profile, his profile with short summary becomes more attractive than previous form to client.
+* At last after this change, his profile looks better and attracts more clients' attention.
+## Acceptance Criteria
+* As a free lancer he wants to edit his profile page.
+* As a free lancer he wants to add short summary text as an annotation.
