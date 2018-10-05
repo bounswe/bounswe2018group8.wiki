@@ -70,7 +70,7 @@ Alex was born in 2000 in india. He was a very smart student and after finishing 
 ## User Scenario
 * First of all he must sign up and login to the site.
 * He created his own profile.
-* He started to organize an impressive profile for taking adequate works so, he decided to add the application he wrote at the age of 15 for annottion and added his own mobile app sakızsepeti.com.  
+* He started to organize an impressive profile for taking adequate works so, he decided to add the application he wrote at the age of 15 for annotation and added his own mobile app sakızsepeti.com.  
 * From now on he gained more advantage in customer searches and reached more customers.
 * He took his first job and bought his plane ticket to istanbul.
 ## Acceptance Criteria
