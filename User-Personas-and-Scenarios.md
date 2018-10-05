@@ -45,3 +45,22 @@ Rahmetullah was born in Mardin and he graduated from an high school in Istanbul.
 ## Acceptance Criteria
 * As a free lancer he wants to edit his profile page.
 * As a free lancer he wants to add short summary text as an annotation.
+
+## Pelinsu Tuncer
+Pelinsu was born in Istanbul and she is currently a student in a college. She is a fashion enthusiast. She likes to wear trendy clothes and wants to wear uniquely. She would like to have clothes only for herself, and she doesn’t know how to sew. She searched tailors for this job and tailors told her extreme prices. She feels upset and desperate, then she finds our website. Now she wants to create a project for a nice pullover, because winter is coming. However, she wants a really specific pullover that she designed herself- and with specific colors in some places of it annotated, such as vivid tangerine, maroon and dusty rose. She wants this colors in some particular parts of the pullover, vivid tangerine in upright, maroon in the middle and dusty rose in the whole left hand side. Since working with a tailor was too expensive for her, she hopes that she can find a freelancer to sew her clothes.
+## User Scenario
+* First she has to sign up then she has to login.
+* Second she has to create project.
+* Third she should clearly describe what she wants in this project.
+* Then she should add her design in this project. 
+* Her design clearly shows the colorful parts- yet it doesn’t feel too obvious. She starts annotating the picture of her design. 
+* She selects and marks the colorful parts of her pullover with the matching specific color, so that the sewer should use exact color that she wants. She also annotates the fabric that should be used in this pullover and how thick the pullover should be. When one moves his cursor on this design, one should clearly see the details of this design.
+* After she finishes her details in the project, she should upload the project.
+* Then she should be able to visit profile of free lancers who bid her project give the project for  him/her.
+* Then she should select a freelancer and pay to the website.
+* After the job is done, she should be able to rate and comment about free lancer. 
+
+## Acceptance Criteria
+* As a client she wants to create a project and free lancers to bid for her project.
+* As a client she wants to specify the details about the project. She wants to describe what she wants exactly, using pictures, text and annotations in her design.
+* As a client she wants to see profile of free lancers and comment about them.
