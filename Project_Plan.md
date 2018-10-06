@@ -1,6 +1,6 @@
+## Project Plan For CMPE352
 
-
-# [Project_plan.pod - V1.2](https://github.com/bounswe/bounswe2018group8/blob/master/CMPE352_ProjectPlan_V1.2.pod)
+Pdf version can be seen from [here.](https://github.com/bounswe/bounswe2018group8/blob/master/352-%20Project%20Plan-v1.2.pdf)
 
 **Additional features in v1.2**
 * kept up-to-dated
@@ -15,10 +15,8 @@
 * Determining dependency among tasks. 
 * Predicting and adjusting the required timing of tasks. 
 
-# [Project_plan.pdf - V1.2](https://github.com/bounswe/bounswe2018group8/blob/master/352-%20Project%20Plan-v1.2.pdf)
+## Project Plan For CMPE451
 
+![Project Plan](https://github.com/bounswe/bounswe2018group8/blob/master/Related/ProjectPlan451.png)
 
-
-### **Documentation For Plan:** https://docs.google.com/spreadsheets/d/1uUG5mU9WokJ2TqfvCEcZNPEbG_aYLMoZJf8PpfA14QQ/edit?ts=5a91acdb&pli=1#gid=1493953838
-
-
+Pdf version of the Project Plan For CMPE451 can be seen from [here.](https://github.com/bounswe/bounswe2018group8/blob/master/Related/CMPE451_v4.pdf)
