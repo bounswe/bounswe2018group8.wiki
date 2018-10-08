@@ -15,7 +15,7 @@ The main objective of the project is providing an environment for clients and fr
 * [Burak Tepedelen]()
 * [Kübra Eryılmaz](https://github.com/bounswe/bounswe2018group8/wiki/K%C3%BCbra-Ery%C4%B1lmaz) (communicator)
 * [Mehmet Çalım]()
-* [Ozan Kınasakal]()
+* [Ozan Kınasakal](https://github.com/bounswe/bounswe2018group8/wiki/Ozan-Kınasakal)
 * [Semih Arı](https://github.com/bounswe/bounswe2018group8/wiki/Semih-Ar%C4%B1)
 * [Umut Barış Öztunç]() 
 * [Orkan Akısü](https://github.com/bounswe/bounswe2018group8/wiki/Orkan-Ak%C4%B1s%C3%BC) (old member)
