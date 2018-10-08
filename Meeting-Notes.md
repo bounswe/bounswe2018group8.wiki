@@ -9,7 +9,7 @@
 * [Meeting #6](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%236) - 15 Mar 2018 
 * [Meeting #7](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%237) - 23 Mar 2018
 * [Meeting #8](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%238) - 29 Mar 2018
-
-
+* [Meeting #9](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%239) - 
+* [Meeting #10](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%2310) - 
 * [Meeting #11](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%2311) - 27 Sep 2018
 * [Meeting #12](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%2312) - 03 Oct 2018
