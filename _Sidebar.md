@@ -13,7 +13,7 @@
 * [İsmet Dağlı](https://github.com/bounswe/bounswe2018group8/wiki/İsmet-Dağlı) (old)
 * [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap) (old)
 * [Selim Karaduman](https://github.com/bounswe/bounswe2018group8/wiki/Selim-Karaduman) (old)
-* 
+
 ## Project
 * [Project Description](https://github.com/bounswe/bounswe2018group8/blob/master/Related/FreelancerProjectDescription.pdf)
 * [Project Requirements](https://github.com/bounswe/bounswe2018group8/wiki/Requirements)
