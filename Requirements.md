@@ -47,7 +47,6 @@
    * **1.1.5** Recommendation System  
       There shall be a recommendation mechanism which provides functionalities both for freelancers and clients. 
       * **1.1.5.1** The freelancers shall be recommended new projects based on previously completed projects, interest areas and fee.
-      * **1.1.5.2** The clients shall be recommended freelancers based on shared project participation, project content and specifications.
    * **1.1.6** Notification System  
        * **1.1.6.1** Any change in the project description shall be notified to freelancers who made a bid on the project.
        * **1.1.6.2** All user types shall be notified when their account balance changes.
