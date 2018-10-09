@@ -17,6 +17,7 @@ Pdf version can be seen from [here.](https://github.com/bounswe/bounswe2018group
 
 ## Project Plan For CMPE451
 
-![Project Plan](https://github.com/bounswe/bounswe2018group8/blob/master/Related/ProjectPlan451.png)
+![Project Plan](https://github.com/bounswe/bounswe2018group8/blob/master/Related/plan451-1.png)
+![Project Plan](https://github.com/bounswe/bounswe2018group8/blob/master/Related/plan451-2.png)
 
 Pdf version of the Project Plan For CMPE451 can be seen from [here.](https://github.com/bounswe/bounswe2018group8/blob/master/Related/CMPE451.pdf)
