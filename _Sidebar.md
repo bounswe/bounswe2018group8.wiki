@@ -7,12 +7,6 @@
 * [Ozan Kınasakal](https://github.com/bounswe/bounswe2018group8/wiki/Ozan-Kınasakal)
 * [Semih Arı](https://github.com/bounswe/bounswe2018group8/wiki/Semih-Ar%C4%B1)
 * [Umut Barış Öztunç]()
-* [Orkan Akısü](https://github.com/bounswe/bounswe2018group8/wiki/Orkan-Ak%C4%B1s%C3%BC) (old)
-* [İsmail Levent Baş](https://github.com/bounswe/bounswe2018group8/wiki/İsmail-Levent-Baş) (old)
-* [Abdullah Coşkun](https://github.com/bounswe/bounswe2018group8/wiki/Abdullah-Coşkun) (old)
-* [İsmet Dağlı](https://github.com/bounswe/bounswe2018group8/wiki/İsmet-Dağlı) (old)
-* [Yaman Kındap](https://github.com/bounswe/bounswe2018group8/wiki/Yaman-Kındap) (old)
-* [Selim Karaduman](https://github.com/bounswe/bounswe2018group8/wiki/Selim-Karaduman) (old)
 
 ## Project
 * [Project Description](https://github.com/bounswe/bounswe2018group8/blob/master/Related/FreelancerProjectDescription.pdf)
