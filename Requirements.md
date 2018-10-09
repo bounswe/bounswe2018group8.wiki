@@ -9,8 +9,6 @@
 
 * **Password** : A secret string that is used to prove users' right to enter the system.
 
-* **Profile page** : A page that contains information about the corresponding user.
-
 * **Project** : An assignment that is created by a user on the system.
 
 * **Tag** : A distinctive string that describes a feature about projects.
@@ -59,7 +57,7 @@
           A user shall be able to create a project.  
           * **1.2.1.1.1** Project creation shall require a project description, categorization of the project, deadline, minimum and maximum bid price.
       * **1.2.1.2** Profile Creation  
-          A user shall have a profile page and he/she shall be able to enter his/her details, experiences and so on to his/her profile.
+          A user shall have a profile and he/she shall be able to enter his/her e-mail, experiences and profile picture on to his/her profile.
       * **1.2.1.3** Feedback
          * **1.2.1.3.1** Rating  
              A client shall be able to rate the freelancer that works on the project after the client approves the project is ended.
