@@ -3,7 +3,7 @@
 * [Berkay Kozan]()
 * [Burak Tepedelen]()
 * [Kübra Eryılmaz](https://github.com/bounswe/bounswe2018group8/wiki/K%C3%BCbra-Ery%C4%B1lmaz) (communicator)
-* [Mehmet Çalım]()
+* [Mehmet Çalım](https://github.com/bounswe/bounswe2018group8/wiki/Mehmet-%C3%87al%C4%B1m)
 * [Ozan Kınasakal](https://github.com/bounswe/bounswe2018group8/wiki/Ozan-Kınasakal)
 * [Semih Arı](https://github.com/bounswe/bounswe2018group8/wiki/Semih-Ar%C4%B1)
 * [Umut Barış Öztunç]()
