@@ -51,6 +51,9 @@
    * **1.1.7** Browsing
       * **1.1.7.1** A user shall be able to view the public projects on the home page.
       * **1.1.7.2** A freelancer shall be able to view the recommended projects.
+* **1.1.8** Annotation
+    * **1.1.8.1**A user shall be able to add annotations to his/her profile.
+    * **1.1.8.2**A user shall be able to add annotations to a project description, which is in a project this user created before.
 * **1.2** User Requirements
    * **1.2.1** Registered User Requirements
       * **1.2.1.1** Project Creation  
@@ -116,7 +119,5 @@
     - A user shall be able to store at least reasonable(to be decided later) amount of data.
 * **2.6** Usability
     - The platform shall be easy to use and easily learnable.
-* **2.7** Annotation
-    - The system should follow the standards introduced by the W3C Web Annotation Data Model.
 
 ***
