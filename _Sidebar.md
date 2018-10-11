@@ -43,6 +43,7 @@
 * [Meeting #10](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%2310)
 * [Meeting #11](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%2311)
 * [Meeting #12](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%2312)
+* [Meeting #13](https://github.com/bounswe/bounswe2018group8/wiki/Meeting-%2313)
 ## Planning
 * [Communication Plan](https://github.com/bounswe/bounswe2018group8/wiki/Communication-Plan)
 
