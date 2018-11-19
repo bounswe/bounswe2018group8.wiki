@@ -6,7 +6,7 @@
 * [Mehmet Çalım](https://github.com/bounswe/bounswe2018group8/wiki/Mehmet-%C3%87al%C4%B1m)
 * [Ozan Kınasakal](https://github.com/bounswe/bounswe2018group8/wiki/Ozan-Kınasakal)
 * [Semih Arı](https://github.com/bounswe/bounswe2018group8/wiki/Semih-Ar%C4%B1)
-* [Umut Barış Öztunç]()
+* [Umut Barış Öztunç](https://github.com/bounswe/bounswe2018group8/wiki/Umut-Bar%C4%B1%C5%9F-%C3%96ztun%C3%A7)
 
 ## Project
 * [Project Description](https://github.com/bounswe/bounswe2018group8/blob/master/Related/FreelancerProjectDescription.pdf)
