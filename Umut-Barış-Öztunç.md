@@ -7,4 +7,3 @@ I'm a security researcher who studies Computer Engineering at Boğaziçi Univers
 ### Social
 * [LinkedIn](https://www.linkedin.com/in/umutoztunc)
 * [Twitter](https://twitter.com/umutoztunc)
-* [Facebook](https://www.facebook.com/umutoztunc)
