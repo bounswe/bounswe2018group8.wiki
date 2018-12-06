@@ -51,6 +51,7 @@
 
 ## Milestone Reports
 * [Milestone Report -1 ](https://github.com/bounswe/bounswe2018group8/blob/master/Related/Milestone%20Report-1%20%20(1).pdf)
+* [Milestone Report -2 ](https://github.com/bounswe/bounswe2018group8/blob/master/Related/Milestone%20Report%202%20(3).pdf)
 
 
 ## Templates
