@@ -1,6 +1,6 @@
 ## Group Members
 * [Abdurrahim Eskin](https://github.com/bounswe/bounswe2018group8/wiki/Abdurrahim-ESK%C4%B0N) 
-* [Berkay Kozan]()
+* [Berkay Kozan](https://github.com/bounswe/bounswe2018group8/wiki/Berkay-Kozan)
 * [Burak Tepedelen]()
 * [Kübra Eryılmaz](https://github.com/bounswe/bounswe2018group8/wiki/K%C3%BCbra-Ery%C4%B1lmaz) (communicator)
 * [Mehmet Çalım](https://github.com/bounswe/bounswe2018group8/wiki/Mehmet-%C3%87al%C4%B1m)
