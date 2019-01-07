@@ -16,7 +16,8 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group8/wiki/Sequence-Diagrams)
 * [Use Cases](https://github.com/bounswe/bounswe2018group8/wiki/Use-Case-Scenarios)
 * [Test Cases](https://github.com/bounswe/bounswe2018group8/wiki/Test-Cases)
-* [API Endpoints](https://github.com/bounswe/bounswe2018group8/blob/master/README.md)
+* [API Endpoints](https://github.com/bounswe/bounswe2018group8/blob/master/README.md)
+
 ## Assignments
 * [Research](https://github.com/bounswe/bounswe2018group8/wiki/Research)
 * [Twitter API](https://github.com/bounswe/bounswe2018group8/wiki/TwitterAPi)
