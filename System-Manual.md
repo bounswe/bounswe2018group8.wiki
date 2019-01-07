@@ -34,3 +34,13 @@ PORT = <your-database-port>
 * Run `./serve.sh` to run the backend server.
 
 Your backend code should be running on http://localhost:80/ now!
+
+## Android
+* Clone the repository to your computer.
+* Open Android Studio
+* Open android part in Android Studio.
+* Build the project.
+* Plug in an Android device and run the project.
+* The project is running in the device.
+* This app needs minimum SDK version of 17 (Jelly Bean)
+* This app needs Internet Permission continuously, while this app is active.
