@@ -287,3 +287,39 @@ Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Outp
 2|Guest User types email and password |"ID: mehmet_yigit PW: 5801a.38"|invalid||
 3|Guest User click the login page ||unsuccesful login||
 4|The system requests the latest double content list||Recommendant contents are displayed at homepage||
+
+# Test Case ID:AddingBalance
+**Title:** Adding balance to user balance
+
+**Test Priority:** Medium
+
+**Test Scenario:** A registered user want to add a balance.
+
+**Test Purpose:** To test if biding mechanism works perfectly.
+
+**Designed by:** Mehmet Çalım
+
+**Design date:** 07/01/2019
+
+**Executed by:** -
+
+**Execution date:** -
+
+**Related Requirements:** 1.2.1.8.1, 1.2.1.8.1.1(Financial Transaction)
+
+**Preconditions:** 
+  A registered user logged in successfully.
+
+## Table
+Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
+:---: | :---: | :---: | :---: | :---: | 
+1|User logged in successfully to Gratelancer || Redirection to homepage feed.||
+2|Then user clicked "Profile" button.|| Redirection to her profile page and her details are showed.||
+3|The user clicked "Deposit" button and entered a deposit value || Deposit value is loaded to user's balance.  ||
+4|Then user logged out and logged in again. Then moved to profile page to check balance again || Balance is showed with a value that is deposited recently. ||
+
+Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Output| 
+:---: | :---: | :---: | :---: | :---: | 
+1|A guest visited Gratelancer and is redirected to homepage.|| Homepage feed is showed ||
+2|Then she clicked "Profile" button || Neither profile section nor deposit section are showed and she is redirected to login/register page. ||
+
