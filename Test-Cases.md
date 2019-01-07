@@ -295,7 +295,7 @@ Steps  | Steps of Testing  |  Test Data    | 	Expected Output    |   Actual Outp
 
 **Test Scenario:** A registered user want to add a balance.
 
-**Test Purpose:** To test if biding mechanism works perfectly.
+**Test Purpose:** To test if deposit mechanism works perfectly.
 
 **Designed by:** Mehmet Çalım
 
