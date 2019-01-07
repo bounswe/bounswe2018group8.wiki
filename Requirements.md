@@ -37,7 +37,7 @@
       * **1.1.1.2**  Filtered Search  
           The search engine shall support filtering by category and price.
    * **1.1.2** Project Creation Mechanism  
-       The system shall allow clients to create projects.
+       The system shall allow registered users to create projects.
    * **1.1.3** Bidding Mechanism  
        There shall be a bidding mechanism such that the biddings of the freelancer shall only be seen by the corresponding client.
    * **1.1.4** Freelancer Client Interaction  
